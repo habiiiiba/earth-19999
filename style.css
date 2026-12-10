@@ -1,0 +1,1100 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+/*intro-splash*/
+
+.intro {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 10;
+  object-fit: cover;
+  transition: 4s ease-in-out;
+}
+
+.fade-out {
+  opacity: 0;
+  pointer-events: none;
+}
+/* WELCOME DIALOG */
+#welcomeDialog {
+  width: min(550px, 85%);
+  padding: 35px;
+  border: 2px solid #7d2ed8;
+  border-radius: 15px;
+
+  background-image:
+    linear-gradient(rgba(10, 12, 22, 0.35), rgba(10, 12, 22, 0.4)),
+    url(media/welcomemessagebg.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  color: #f4eaff;
+
+  text-align: center;
+  font-family: Georgia, serif;
+
+  box-shadow:
+    0 0 15px rgba(125, 46, 216, 0.7),
+    0 0 35px rgba(125, 46, 216, 0.4);
+
+  margin: auto;
+}
+
+/* DIALOG HEADING */
+#welcomeDialog h2 {
+  color: #fff828;
+  font-size: 26px;
+  letter-spacing: 3px;
+  text-shadow: 0 0 10px #fff828;
+  margin-bottom: 25px;
+}
+
+/* DIALOG TEXT */
+#welcomeDialog p {
+  font-size: 17px;
+  line-height: 1.8;
+  letter-spacing: 0.5px;
+  color: #f4edff;
+}
+
+/* DARK BACKDROP */
+#welcomeDialog::backdrop {
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(5px);
+}
+/*lockscreen-content*/
+.content {
+  background-image: url(media/lock-screen.jpeg);
+  background-size: cover;
+  width: 100%;
+  height: 100vh;
+  position: relative;
+}
+
+.content a {
+  display: inline-block;
+  width: fit-content;
+  height: fit-content;
+}
+
+.vormirPlanet {
+  position: absolute;
+  top: 80px;
+  right: 270px;
+}
+
+.vormirPlanet img {
+  display: block;
+  width: 170px;
+  height: auto;
+}
+
+.xandarPlanet {
+  position: absolute;
+  top: 50px;
+  left: 280px;
+}
+
+.xandarPlanet img {
+  display: block;
+  width: 400px;
+  height: auto;
+}
+
+.asgardTree {
+  position: absolute;
+  bottom: 80px;
+  left: 50px;
+}
+
+.asgardTree img {
+  display: block;
+  width: 200px;
+  height: auto;
+}
+
+.TVA {
+  position: absolute;
+  bottom: 80px;
+  left: 570px;
+}
+
+.TVA img {
+  display: block;
+  width: 170px;
+  height: auto;
+}
+
+.content a img {
+  transition:
+    transform 0.3s ease,
+    filter 0.3s ease;
+}
+
+.content h4 {
+  color: #290087;
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-shadow:
+    0 0 5px #fff828,
+    0 0 10px #fff828,
+    0 0 15px #fff828;
+}
+
+.content a:hover img {
+  transform: translateY(-10px) scale(1.05);
+  filter: drop-shadow(0 0 12px rgba(70, 170, 255, 0.8));
+}
+
+.earthPlanet {
+  position: absolute;
+  bottom: 25px;
+  right: 20px;
+  text-align: center;
+}
+
+#earthPlanet {
+  display: block;
+  width: 250px;
+  height: auto;
+  transition:
+    transform 0.3s ease,
+    filter 0.3s ease;
+}
+
+#earthPlanet:hover {
+  transform: translateY(-10px) scale(1.05);
+  filter: drop-shadow(0 0 12px rgba(70, 170, 255, 0.8));
+}
+
+/*vormir and xandar*/
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  text-align: center;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+h1 {
+  padding-top: 35px;
+  letter-spacing: 8px;
+}
+
+.characters {
+  padding: 20px;
+}
+
+.character {
+  display: none;
+  width: 500px;
+  max-width: 100%;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.character.active {
+  display: block;
+}
+
+.character img {
+  width: 100%;
+  height: 500px;
+  object-fit: contain;
+}
+
+.character:hover {
+  transform: translateY(-10px);
+}
+
+.character h3 {
+  letter-spacing: 2px;
+}
+
+/* SLIDER */
+
+.slider-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.arrow {
+  flex-shrink: 0;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  font-size: 24px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* VORMIR THEME */
+
+.vormir {
+  background-image: url("media/vormirpg.jpeg");
+}
+
+.vormir h1 {
+  color: #d8b5f5;
+  text-shadow: 0 0 15px purple;
+}
+
+.vormir .character img {
+  filter: drop-shadow(0 0 12px purple);
+}
+
+.vormir .character h3 {
+  color: #e2c5fa;
+}
+
+.vormir .arrow {
+  background-color: rgba(40, 21, 56, 0.85);
+  color: #e2c5fa;
+  border: 1px solid #a66bd1;
+  box-shadow: 0 0 12px purple;
+}
+
+.vormir .arrow:hover {
+  background-color: #a66bd1;
+  color: white;
+}
+
+/* XANDAR THEME */
+
+.xandar {
+  background-image: url("media/xandarbg.jpeg");
+}
+
+.xandar h1 {
+  color: #166585;
+  text-shadow: 0 0 15px rgb(0, 81, 128);
+}
+
+.xandar .character img {
+  filter: drop-shadow(0 0 12px rgb(3, 78, 97));
+}
+
+.xandar .character h3 {
+  color: #1695c7;
+}
+
+.xandar .arrow {
+  background-color: rgba(21, 37, 56, 0.85);
+  color: #c5effa;
+  border: 1px solid #3782a0;
+  box-shadow: 0 0 12px rgb(1, 77, 107);
+}
+
+.xandar .arrow:hover {
+  background-color: #6bacd1;
+  color: white;
+}
+
+/*TVA*/
+.tvaPage {
+  background-image: url(media/tvaBG.jpeg);
+}
+
+.tvaPage h1 {
+  color: #1a1412;
+  text-shadow: 0 0 15px #ffd966;
+}
+
+.tvaPage .character img {
+  filter: drop-shadow(0 0 10px #ffd966);
+}
+
+.tvaPage .character h3 {
+  color: #1a1412;
+}
+
+.tvaPage .arrow {
+  background-color: #d95b26;
+  color: #cfa45f;
+  border: 1px solid #4e727b;
+  box-shadow: 0 0 12px #ffd966;
+}
+
+.tvaPage .arrow:hover {
+  background-color: #db710d;
+  color: white;
+}
+
+/*asgard*/
+.asgard {
+  background-image: url("media/asgardpg.jpeg");
+}
+
+.asgard h1 {
+  color: #7b89f4;
+  text-shadow: 0 0 15px #ffb400;
+}
+
+.asgard .character img {
+  filter: drop-shadow(0 0 12px #ffb400);
+}
+
+.asgard .character h3 {
+  color: #7b89f4;
+}
+
+.asgard .arrow {
+  background-color: #870000;
+  color: #7a7a7a;
+  border: 1px solid #4e727b;
+  box-shadow: 0 0 12px #ffb400;
+}
+
+.asgard .arrow:hover {
+  background-color: #c91400;
+  color: white;
+}
+
+/*talokan*/
+.talokan {
+  background-image: url("media/talokanpg.jpeg");
+}
+
+.talokan h1 {
+  color: #9d7359;
+  text-shadow: 0 0 15px #6e8460;
+}
+
+.talokan .character img {
+  filter: drop-shadow(0 0 12px #6e8460);
+}
+
+.talokan .character h3 {
+  color: #9d7359;
+}
+
+.talokan .arrow {
+  background-color: #2b3e4a;
+  color: #6cb6e4;
+  border: 1px solid #4e727b;
+  box-shadow: 0 0 12px #878f82;
+}
+
+.talokan .arrow:hover {
+  background-color: #304756;
+  color: white;
+}
+
+/*kamarTaj*/
+.kamarTaj {
+  background-image: url("media/kamarTajpg.jpeg");
+}
+
+.kamarTaj h1 {
+  color: #6e352c;
+  text-shadow: 0 0 15px #32302c;
+}
+
+.kamarTaj .character img {
+  filter: drop-shadow(0 0 12px #32302c);
+}
+
+.kamarTaj .character h3 {
+  color: #6e352c;
+}
+
+.kamarTaj .arrow {
+  background-color: #423826;
+  color: #c8b598;
+  border: 1px solid #4e727b;
+  box-shadow: 0 0 12px #878f82;
+}
+
+.kamarTaj .arrow:hover {
+  background-color: #514837;
+  color: white;
+}
+
+/*Egypt*/
+.egypt {
+  background-image: url("media/egyptpg.jpeg");
+}
+
+.egypt h1 {
+  color: #c98928;
+  text-shadow: 0 0 15px #323659;
+}
+
+.egypt .character img {
+  filter: drop-shadow(0 0 12px #323659);
+}
+
+.egypt .character h3 {
+  color: #c98928;
+}
+
+.egypt .arrow {
+  background-color: #7f2f07;
+  color: #928464;
+  border: 1px solid #4e727b;
+  box-shadow: 0 0 12px #323659;
+}
+
+.egypt .arrow:hover {
+  background-color: #ab5419;
+  color: white;
+}
+
+/*wakanda*/
+.wakanda {
+  background-image: url("media/wakanda.jpeg");
+}
+
+.wakanda h1 {
+  color: #ffb612;
+  text-shadow: 0 0 15px #0f6938;
+}
+
+.wakanda .character img {
+  filter: drop-shadow(0 0 12px #0f6938);
+}
+
+.wakanda .character h3 {
+  color: #ffb612;
+}
+
+.wakanda .arrow {
+  background-color: #5a1e14;
+  color: #e8c48a;
+  border: 1px solid #4e727b;
+  box-shadow: 0 0 12px #0f6938;
+}
+
+.wakanda .arrow:hover {
+  background-color: #ab5419;
+  color: white;
+}
+
+/*earth click on*/
+
+#earth {
+  background-image: url(media/earthMap2.jpeg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  z-index: 5;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 650px;
+  height: 450px;
+  margin: 0;
+  padding: 0;
+  filter: drop-shadow(0 0 12px rgba(70, 86, 255, 0.8));
+}
+
+#earth a {
+  color: #ef0107;
+  font-size: 80px;
+  font-weight: 100;
+  text-decoration: none;
+  text-shadow:
+    0 0 5px #e56e6e,
+    0 0 15px #e56e6e,
+    0 0 30px #e56e6e;
+}
+
+#dialogclose {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+#earth .america {
+  position: absolute;
+  top: 135px;
+  left: 95px;
+  font-size: 80px;
+}
+
+#earth .talokanbutton {
+  position: absolute;
+  top: 170px;
+  left: 170px;
+  font-size: 80px;
+}
+
+#earth .egyptDot {
+  position: absolute;
+  bottom: 190px;
+  right: 280px;
+  font-size: 70px;
+}
+
+#earth .africa {
+  position: absolute;
+  bottom: 145px;
+  right: 260px;
+  font-size: 70px;
+}
+
+#earth .asia {
+  position: absolute;
+  top: 175px;
+  right: 165px;
+  font-size: 80px;
+}
+
+/*USA*/
+.usa {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.us {
+  z-index: -1;
+  width: 100%;
+  height: auto;
+  display: block;
+  position: relative;
+}
+
+.usa h1 {
+  position: absolute;
+  top: 0;
+  right: 10;
+  color: #166585;
+  letter-spacing: 8px;
+  text-shadow: 0 0 15px rgb(0, 81, 128);
+}
+
+.spider {
+  position: absolute;
+  top: 260px;
+  right: 410px;
+  width: 150px;
+  height: 50px;
+  border-radius: 25px;
+  font-style: italic;
+  font-weight: bold;
+  background-color: rgb(31, 81, 207);
+}
+
+.daredevil {
+  position: absolute;
+  top: 150px;
+  left: 495px;
+  border-radius: 25px;
+  width: 90px;
+  height: 30px;
+  font-style: italic;
+  font-weight: bold;
+  background-color: rgb(199, 13, 13);
+}
+
+.ca {
+  position: absolute;
+  top: 295px;
+  left: 395px;
+  border-radius: 25px;
+  width: 80px;
+  height: 60px;
+  font-style: italic;
+  font-weight: bold;
+  background-color: rgb(21, 103, 196);
+}
+
+.hulk {
+  position: absolute;
+  bottom: 110px;
+  left: 440px;
+  border-radius: 25px;
+  width: 70px;
+  height: 60px;
+  font-style: italic;
+  font-weight: bold;
+  background-color: rgb(13, 125, 19);
+}
+
+.punisher {
+  position: absolute;
+  bottom: 1px;
+  left: 375px;
+  border-radius: 25px;
+  width: 80px;
+  height: 75px;
+  font-style: italic;
+  font-weight: bold;
+  background-color: rgb(150, 10, 132);
+}
+
+.shield {
+  position: absolute;
+  bottom: -35Q;
+  right: 360px;
+  border-radius: 25px;
+  width: 85px;
+  height: 30px;
+  font-style: italic;
+  font-weight: bold;
+  background-color: rgb(64, 13, 146);
+}
+
+.ds {
+  position: absolute;
+  top: 190px;
+  right: 610px;
+  border-radius: 25px;
+  width: 75px;
+  height: 65px;
+  font-style: italic;
+  font-weight: bold;
+  background-color: rgb(112, 18, 179);
+}
+
+.avengers {
+  position: absolute;
+  top: 280px;
+  left: 500px;
+  border-radius: 25px;
+  width: 85px;
+  height: 70px;
+  font-style: italic;
+  font-weight: bold;
+  background-color: rgb(222, 187, 16);
+}
+
+button {
+  transition:
+    transform 0.3s ease,
+    filter 0.3s ease;
+}
+
+.spider:hover {
+  transform: translateY(-10px) scale(1.05);
+  filter: drop-shadow(0 0 12px rgba(70, 170, 255, 0.8));
+}
+.daredevil:hover {
+  transform: translateY(-10px) scale(1.05);
+  filter: drop-shadow(0 0 12px rgb(199, 13, 13));
+}
+.ca:hover {
+  transform: translateY(-10px) scale(1.05);
+  filter: drop-shadow(0 0 12px rgb(21, 103, 196));
+}
+.hulk:hover {
+  transform: translateY(-10px) scale(1.05);
+  filter: drop-shadow(0 0 12px rgb(13, 125, 19));
+}
+.punisher:hover {
+  transform: translateY(-10px) scale(1.05);
+  filter: drop-shadow(0 0 12px rgb(150, 10, 132));
+}
+.shield:hover {
+  transform: translateY(-10px) scale(1.05);
+  filter: drop-shadow(0 0 12px rgb(64, 13, 146));
+}
+.ds:hover {
+  transform: translateY(-10px) scale(1.05);
+  filter: drop-shadow(0 0 12px rgb(112, 18, 179));
+}
+.avengers:hover {
+  transform: translateY(-10px) scale(1.05);
+  filter: drop-shadow(0 0 12px rgb(222, 187, 16));
+}
+
+.slider {
+  display: none;
+  position: fixed;
+  width: 100%;
+  height: 100vh;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  background-color: rgba(0, 0, 0, 0.75);
+  justify-content: center;
+  align-items: center;
+}
+
+.slides > div {
+  display: none;
+  text-align: center;
+}
+
+.slides .displaySlide {
+  display: block;
+}
+
+.slides img {
+  height: 400px;
+  width: 400px;
+  object-fit: contain;
+  border: 3px solid #8b0000;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(139, 0, 0, 0.6);
+  transition:
+    transform 0.3s ease,
+    filter 0.3s ease;
+}
+
+.slides img:hover {
+  transform: translateY(-10px) scale(1.05);
+  filter: drop-shadow(0 0 12px rgba(70, 170, 255, 0.8));
+}
+
+.slides h3 {
+  color: white;
+  margin-top: 15px;
+}
+
+.prev,
+.next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+
+  font-size: 25px;
+  font-weight: bold;
+
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  border: none;
+  border-radius: 50%;
+
+  width: 45px;
+  height: 45px;
+
+  cursor: pointer;
+}
+
+.prev {
+  left: 300px;
+}
+
+.next {
+  right: 300px;
+}
+
+.close {
+  position: absolute;
+  top: 30px;
+  right: 40px;
+  z-index: 11;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.popUp {
+  z-index: 15;
+  position: fixed;
+
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  width: min(650px, 85vw);
+  height: auto;
+  max-height: 80vh;
+  overflow-y: auto;
+
+  margin: 0;
+  padding: 35px 42px;
+
+  box-sizing: border-box;
+
+  border: 1px solid rgba(137, 159, 219, 0.55);
+  border-radius: 14px;
+
+  background-color: #252522;
+  color: #f2edf8;
+
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.7);
+}
+
+.popUp h3 {
+  color: #463ee7;
+  font-size: 27px;
+  text-align: center;
+
+  margin: 0 0 22px;
+  padding-bottom: 12px;
+
+  border-bottom: 1px solid rgba(154, 154, 240, 0.4);
+
+  letter-spacing: 1px;
+}
+
+.popUp h4 {
+  color: #e3c9ff;
+  font-size: 16px;
+  margin: 15px 0;
+}
+
+.popUp p {
+  font-size: 14px;
+  line-height: 1.8;
+
+  margin: 15px 0;
+
+  text-align: left;
+}
+
+.popUp p,
+.popUp h4 {
+  text-shadow: 0 1px 3px #000000;
+}
+
+.popUp .title {
+  color: #3ea2ff;
+  font-weight: bold;
+  letter-spacing: 0.4px;
+
+  text-shadow: none;
+}
+
+.popUp a {
+  display: inline-block;
+
+  margin-top: 15px;
+  padding: 9px 16px;
+
+  color: #401eff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+
+  border: 1px solid #726bd1;
+  border-radius: 7px;
+
+  transition: 0.3s ease;
+}
+
+.popUp a:hover {
+  background-color: #6a61e2;
+  color: #101522;
+}
+
+.popUp button {
+  position: absolute;
+  top: 13px;
+  right: 15px;
+
+  width: 30px;
+  height: 30px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: rgb(109, 107, 209);
+  color: white;
+
+  font-size: 17px;
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.popUp button:hover {
+  background: #4d41ff;
+  transform: rotate(90deg);
+}
+
+.popUp::-webkit-scrollbar {
+  width: 7px;
+}
+
+.popUp::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+}
+
+.popUp::-webkit-scrollbar-thumb {
+  background: #6856d1;
+  border-radius: 10px;
+}
+
+.popUp::backdrop {
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(4px);
+}
+
+/*usa popup*/
+.spiderPop dialog {
+  background-image:
+    linear-gradient(rgba(10, 12, 22, 0.25), rgba(10, 12, 22, 0.4)),
+    url("media/spiderPop.jpeg");
+
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.darePop dialog {
+  background-image:
+    linear-gradient(rgba(10, 12, 22, 0.25), rgba(10, 12, 22, 0.4)),
+    url("media/daredevilbg.jpeg");
+
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.capPop dialog {
+  background-image:
+    linear-gradient(rgba(10, 12, 22, 0.5), rgba(10, 12, 22, 0.4)),
+    url("media/cabg.jpeg");
+
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.hulkPop dialog {
+  background-image:
+    linear-gradient(rgba(10, 12, 22, 0.3), rgba(10, 12, 22, 0.4)),
+    url("media/hulkbg.jpeg");
+
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.punisherPop dialog {
+  background-image:
+    linear-gradient(rgba(10, 12, 22, 0.3), rgba(10, 12, 22, 0.4)),
+    url("media/punisherbg.jpeg");
+
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.shieldPop dialog {
+  background-image:
+    linear-gradient(rgba(10, 12, 22, 0.5), rgba(10, 12, 22, 0.65)),
+    url("media/shieldbg.jpeg");
+
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.dsPop dialog {
+  background-image:
+    linear-gradient(rgba(10, 12, 22, 0.3), rgba(10, 12, 22, 0.4)),
+    url("media/dsbg.jpeg");
+
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.avengersPop dialog {
+  background-image:
+    linear-gradient(rgba(10, 12, 22, 0.3), rgba(10, 12, 22, 0.4)),
+    url("media/avengersbg.jpeg");
+
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+/*egypt*/
+.egyptPop dialog {
+  background-image:
+    linear-gradient(rgba(10, 12, 22, 0.3), rgba(10, 12, 22, 0.4)),
+    url("media/egyptpopbg.jpeg");
+
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+/*talokan pop*/
+.talokanPop dialog {
+  background-image:
+    linear-gradient(rgba(10, 12, 22, 0.3), rgba(10, 12, 22, 0.4)),
+    url("media/talokanpopbg.jpeg");
+
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+/*kamar-tajpop*/
+.kamartajPop dialog {
+  background-image:
+    linear-gradient(rgba(10, 12, 22, 0.3), rgba(10, 12, 22, 0.4)),
+    url("media/kamartajpopbg.jpeg");
+
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+/*wakandapop*/
+.wakandaPop dialog {
+  background-image:
+    linear-gradient(rgba(10, 12, 22, 0.4), rgba(10, 12, 22, 0.6)),
+    url("media/wakandapopbg.jpeg");
+
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+/*asgardpop*/
+.asgardPop dialog {
+  background-image:
+    linear-gradient(rgba(10, 12, 22, 0.4), rgba(10, 12, 22, 0.6)),
+    url("media/asgardpopbg.jpeg");
+
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+/*tvapop*/
+.tvaPop dialog {
+  background-image:
+    linear-gradient(rgba(10, 12, 22, 0.4), rgba(10, 12, 22, 0.6)),
+    url("media/tvapopbg.jpeg");
+
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+/*vormirpop*/
+.vormirPop dialog {
+  background-image:
+    linear-gradient(rgba(10, 12, 22, 0.4), rgba(10, 12, 22, 0.6)),
+    url("media/vormirpopbg.jpeg");
+
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+/*xanderpop*/
+.xanderPop dialog {
+  background-image:
+    linear-gradient(rgba(10, 12, 22, 0.25), rgba(10, 12, 22, 0.3)),
+    url("media/xanderpopbg.jpeg");
+
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
