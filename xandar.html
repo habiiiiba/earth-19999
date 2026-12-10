@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Xandar</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body class="xandar">
+    <h1>WELCOME TO XANDAR</h1>
+
+    <div class="slider-wrapper">
+      <button class="arrow" onclick="prevCharacterSlide()">&#10094;</button>
+
+      <div class="characters">
+        <div class="character">
+          <img
+            src="media/petter.jpeg"
+            alt="Peter Quill"
+            onclick="peterQuillOpen()"
+          />
+          <h3>PETER QUILL</h3>
+        </div>
+
+        <div class="character">
+          <img
+            src="media/gamoraXandar.jpeg"
+            alt="Gamora"
+            onclick="gamoraOpen()"
+          />
+          <h3>GAMORA</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/groot.jpeg" alt="Groot" onclick="grootOpen()" />
+          <h3>GROOT</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/rocket.jpeg" alt="Rocket" onclick="rocketOpen()" />
+          <h3>ROCKET</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/mantis.jpeg" alt="Mantis" onclick="mantisOpen()" />
+          <h3>MANTIS</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/drax.jpeg" alt="Drax" onclick="draxOpen()" />
+          <h3>DRAX</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/yondo.jpeg" alt="Yondu" onclick="yonduOpen()" />
+          <h3>YONDU</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/kraglin.jpeg" alt="Kraglin" onclick="kraglinOpen()" />
+          <h3>KRAGLIN</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/nebula.jpeg" alt="Nebula" onclick="nebulaOpen()" />
+          <h3>NEBULA</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/thanos.jpeg" alt="Thanos" onclick="thanosOpen()" />
+          <h3>THANOS</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/ronan.jpeg" alt="Ronan" onclick="ronanOpen()" />
+          <h3>RONAN THE ACCUSER</h3>
+        </div>
+
+        <div class="character">
+          <img
+            src="media/powerStone.jpeg"
+            alt="Power Stone"
+            onclick="powerStoneOpen()"
+          />
+          <h3>POWER STONE</h3>
+        </div>
+      </div>
+
+      <button class="arrow" onclick="nextCharacterSlide()">&#10095;</button>
+    </div>
+
+    <div class="xanderPop">
+      <dialog id="peterQuillDialog" class="popUp">
+        <button id="peterQuillDialogclose" onclick="peterQuillClose()">
+          x
+        </button>
+        <h3>Peter Quill</h3>
+        <h4><span class="title">Superhero Name: </span>Star-Lord</h4>
+        <p>
+          <span class="title"> About: </span>A human abducted from Earth as a
+          child and raised by the Ravagers. He becomes the leader of the
+          Guardians of the Galaxy, a group of unlikely heroes who protect the
+          universe. Despite his sarcastic personality and love of music, he
+          deeply cares about his friends and family.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>
+          Guardians of the Galaxy, Guardians of the Galaxy Vol. 2, Avengers:
+          Infinity War, Avengers: Endgame, Thor: Love and Thunder, and Guardians
+          of the Galaxy Vol. 3.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Gamora, Rocket, Drax, Mantis, Groot, Yondu, and Nebula.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Star-Lord">
+          curious for more?
+        </a>
+      </dialog>
+
+      <dialog id="gamoraDialog" class="popUp">
+        <button id="gamoraDialogclose" onclick="gamoraClose()">x</button>
+        <h3>Gamora</h3>
+        <p>
+          <span class="title"> About: </span>A highly skilled assassin and the
+          adopted daughter of Thanos, who was trained to become one of the
+          deadliest fighters in the galaxy. She eventually turns against him and
+          joins the Guardians of the Galaxy. The original Gamora is killed by
+          Thanos on Vormir, but an alternate version from 2014 travels to the
+          future and joins the Ravagers.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>
+          Guardians of the Galaxy, Guardians of the Galaxy Vol. 2, Avengers:
+          Infinity War, Avengers: Endgame, and Guardians of the Galaxy Vol. 3.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Peter Quill, Nebula, Thanos, Drax, and Rocket.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Gamora">
+          curious for more?
+        </a>
+      </dialog>
+
+      <dialog id="grootDialog" class="popUp">
+        <button id="grootDialogclose" onclick="grootClose()">x</button>
+        <h3>Groot</h3>
+        <p>
+          <span class="title"> About: </span>A tree-like alien from the species
+          Flora Colossus who becomes a member of the Guardians of the Galaxy. He
+          can grow and manipulate his branches, regenerate his body, and use his
+          limbs as weapons. The original Groot sacrifices himself to save his
+          friends, but a new Groot grows from a cutting of his body.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>
+          Guardians of the Galaxy, Guardians of the Galaxy Vol. 2, Avengers:
+          Infinity War, Avengers: Endgame, Thor: Love and Thunder, and Guardians
+          of the Galaxy Vol. 3.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          I Am Groot.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Rocket, Peter Quill, Drax, Gamora, and Mantis.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Groot">
+          curious for more?
+        </a>
+      </dialog>
+
+      <dialog id="rocketDialog" class="popUp">
+        <button id="rocketDialogclose" onclick="rocketClose()">x</button>
+        <h3>Rocket</h3>
+        <p>
+          <span class="title"> About: </span>A genetically modified raccoon who
+          becomes a member of the Guardians of the Galaxy. He is a brilliant
+          engineer, weapons expert, and skilled pilot with a sarcastic
+          personality and a difficult past. Despite pretending not to care about
+          others, he develops a strong bond with his fellow Guardians.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>
+          Guardians of the Galaxy, Guardians of the Galaxy Vol. 2, Avengers:
+          Infinity War, Avengers: Endgame, Thor: Love and Thunder, and Guardians
+          of the Galaxy Vol. 3.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Groot, Peter Quill, Lylla, Cosmo, Drax, and Nebula.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Rocket">
+          curious for more?
+        </a>
+      </dialog>
+
+      <dialog id="mantisDialog" class="popUp">
+        <button id="mantisDialogclose" onclick="mantisClose()">x</button>
+        <h3>Mantis</h3>
+        <p>
+          <span class="title"> About: </span>A celestial empath raised by Ego
+          who possesses the ability to sense and influence the emotions of
+          others through physical contact. She joins the Guardians of the Galaxy
+          after helping them defeat Ego. She is also revealed to be Peter
+          Quill's half-sister.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>
+          Guardians of the Galaxy Vol. 2, Avengers: Infinity War, Avengers:
+          Endgame, Thor: Love and Thunder, and Guardians of the Galaxy Vol. 3.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Peter Quill, Drax, Ego, Gamora, Rocket, and Groot.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Mantis">
+          curious for more?
+        </a>
+      </dialog>
+
+      <dialog id="draxDialog" class="popUp">
+        <button id="draxDialogclose" onclick="draxClose()">x</button>
+        <h3>Drax</h3>
+        <h4><span class="title">Superhero Name: </span>Drax the Destroyer</h4>
+        <p>
+          <span class="title"> About: </span>A powerful warrior whose family was
+          murdered by Ronan under Thanos's orders. Driven by revenge, he
+          initially joins the Guardians of the Galaxy to hunt down those
+          responsible. Although he is physically strong and often takes things
+          literally, he develops a deep sense of friendship and loyalty toward
+          his fellow Guardians.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>
+          Guardians of the Galaxy, Guardians of the Galaxy Vol. 2, Avengers:
+          Infinity War, Avengers: Endgame, Thor: Love and Thunder, and Guardians
+          of the Galaxy Vol. 3.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Peter Quill, Mantis, Gamora, Rocket, Groot, and Ronan.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Drax">
+          curious for more?
+        </a>
+      </dialog>
+
+      <dialog id="yonduDialog" class="popUp">
+        <button id="yonduDialogclose" onclick="yonduClose()">x</button>
+        <h3>Yondu Udonta</h3>
+        <p>
+          <span class="title"> About: </span>A blue-skinned alien and leader of
+          a Ravager clan who abducts Peter Quill from Earth as a child. Although
+          he initially raises Peter as a member of his crew, he secretly
+          protects him and eventually sacrifices himself to save him. He is
+          known for controlling a powerful Yaka arrow using a special whistle.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>
+          Guardians of the Galaxy and Guardians of the Galaxy Vol. 2.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Peter Quill, Kraglin, Rocket, and Stakar Ogord.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Yondu_Udonta">
+          curious for more?
+        </a>
+      </dialog>
+
+      <dialog id="kraglinDialog" class="popUp">
+        <button id="kraglinDialogclose" onclick="kraglinClose()">x</button>
+        <h3>Kraglin</h3>
+        <p>
+          <span class="title"> About: </span>A Ravager who serves as Yondu's
+          loyal first mate and later joins the Guardians of the Galaxy. After
+          Yondu's death, he inherits his Yaka arrow and gradually learns to
+          control it using the special whistle technology.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>
+          Guardians of the Galaxy, Guardians of the Galaxy Vol. 2, Avengers:
+          Endgame, and Guardians of the Galaxy Vol. 3.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Yondu, Peter Quill, Rocket, and Cosmo.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Kraglin">
+          curious for more?
+        </a>
+      </dialog>
+
+      <dialog id="nebulaDialog" class="popUp">
+        <button id="nebulaDialogclose" onclick="nebulaClose()">x</button>
+        <h3>Nebula</h3>
+        <p>
+          <span class="title"> About: </span>A cybernetically enhanced warrior
+          and the adopted daughter of Thanos. She grows up competing against her
+          sister Gamora, enduring painful modifications whenever she loses.
+          After years of resentment and conflict, she eventually turns against
+          Thanos and becomes a member of the Guardians of the Galaxy and an ally
+          of the Avengers.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>
+          Guardians of the Galaxy, Guardians of the Galaxy Vol. 2, Avengers:
+          Infinity War, Avengers: Endgame, and Guardians of the Galaxy Vol. 3.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Gamora, Thanos, Peter Quill, Rocket, and Drax.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Nebula">
+          curious for more?
+        </a>
+      </dialog>
+
+      <dialog id="thanosDialog" class="popUp">
+        <button id="thanosDialogclose" onclick="thanosClose()">x</button>
+        <h3>Thanos</h3>
+        <p>
+          <span class="title"> About: </span>A powerful Titan warlord who
+          believes that eliminating half of all life in the universe is
+          necessary to prevent overpopulation and resource scarcity. He seeks to
+          collect all six Infinity Stones so he can wipe out half of all life
+          with a single snap. He succeeds in Avengers: Infinity War but is
+          eventually defeated by the Avengers.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>
+          The Avengers, Guardians of the Galaxy, Avengers: Age of Ultron,
+          Avengers: Infinity War, and Avengers: Endgame.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Gamora, Nebula, Ronan the Accuser, Tony Stark, Thor, and Steve Rogers.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Thanos">
+          curious for more?
+        </a>
+      </dialog>
+
+      <dialog id="ronanDialog" class="popUp">
+        <button id="ronanDialogclose" onclick="ronanClose()">x</button>
+        <h3>Ronan the Accuser</h3>
+        <p>
+          <span class="title"> About: </span>A radical Kree military leader who
+          refuses to accept the peace treaty between the Kree Empire and Xandar.
+          He allies himself with Thanos in exchange for help destroying Xandar,
+          but later decides to keep the Power Stone for himself and use it to
+          destroy the planet. He is ultimately defeated by the Guardians of the
+          Galaxy.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>
+          Guardians of the Galaxy and Captain Marvel.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Thanos, Nebula, Korath, Carol Danvers, and Drax.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Ronan">
+          curious for more?
+        </a>
+      </dialog>
+
+      <dialog id="powerStoneDialog" class="popUp">
+        <button id="powerStoneDialogclose" onclick="powerStoneClose()">
+          x
+        </button>
+        <h3>Power Stone</h3>
+        <p>
+          <span class="title"> About: </span>One of the six Infinity Stones,
+          representing the power of the universe. It grants its wielder immense
+          destructive energy and the ability to destroy entire planets. However,
+          its power is so great that ordinary beings cannot safely handle it
+          without protection. It was originally hidden inside an Orb and later
+          came into the possession of the Nova Corps before Thanos obtained it.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>
+          Guardians of the Galaxy, Avengers: Infinity War, and Avengers:
+          Endgame.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Peter Quill, Ronan the Accuser, Thanos, and the Nova Corps.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Power_Stone">
+          curious for more?
+        </a>
+      </dialog>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

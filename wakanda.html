@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wakanda</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="wakanda">
+    <h1>WELCOME TO WAKANDA</h1>
+
+    <div class="slider-wrapper">
+      <button class="arrow" onclick="prevCharacterSlide()">&#10094;</button>
+
+      <div class="characters">
+        <div class="character">
+          <img
+            src="media/blackPanther.jpeg"
+            alt="Black Panther"
+            onclick="tchallaOpen()"
+          />
+          <h3>T'CHALLA "BLACK PANTHER"</h3>
+        </div>
+
+        <div class="character">
+          <img
+            src="media/erikKillmonger.jpeg"
+            alt="Erik Killmonger"
+            onclick="killmongerOpen()"
+          />
+          <h3>ERIK KILLMONGER</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/shuri.jpeg" alt="Shuri" onclick="shuriOpen()" />
+          <h3>SHURI</h3>
+        </div>
+
+        <div class="character">
+          <img
+            src="media/ramonda.jpeg"
+            alt="Queen Ramonda"
+            onclick="ramondaOpen()"
+          />
+          <h3>QUEEN RAMONDA</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/okoye.jpeg" alt="Okoye" onclick="okoyeOpen()" />
+          <h3>OKOYE</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/nakia.jpeg" alt="Nakia" onclick="nakiaOpen()" />
+          <h3>NAKIA</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/mbaku.jpeg" alt="M'Baku" onclick="mbakuOpen()" />
+          <h3>M'BAKU</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/ayo.jpeg" alt="Ayo" onclick="ayoOpen()" />
+          <h3>AYO</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/aneka.jpeg" alt="Aneka" onclick="anekaOpen()" />
+          <h3>ANEKA</h3>
+        </div>
+      </div>
+
+      <button class="arrow" onclick="nextCharacterSlide()">&#10095;</button>
+    </div>
+
+    <div class="wakandaPop">
+      <dialog id="tchallaDialog" class="popUp">
+        <button id="tchallaDialogclose" onclick="tchallaClose()">x</button>
+        <h3>T'Challa</h3>
+        <h4><span class="title">Superhero Name: </span> Black Panther</h4>
+        <p>
+          <span class="title"> About: </span>
+          The king of Wakanda who inherits the Black Panther mantle and fights
+          to protect his nation while learning to open Wakanda’s isolationist
+          policies to the outside world. In the main MCU timeline, his death is
+          acknowledged following Chadwick Boseman’s passing, and his son
+          Toussaint is later revealed in Wakanda Forever.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Captain America: Civil War, Black
+          Panther, Avengers: Infinity War, and Avengers: Endgame.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          What If...? (alternate versions).
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Shuri, Queen Ramonda, Okoye, Nakia, and M'Baku.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Black_Panther"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="killmongerDialog" class="popUp">
+        <button id="killmongerDialogclose" onclick="killmongerClose()">
+          x
+        </button>
+        <h3>Erik Killmonger</h3>
+        <h4><span class="title">Villain Name: </span> Killmonger</h4>
+        <p>
+          <span class="title"> About: </span>
+          Born N'Jadaka, he is T'Challa’s cousin and a former black-ops soldier
+          who returns to Wakanda to claim the throne and use its technology to
+          fight global oppression. After losing his duel to T'Challa in Black
+          Panther, he refuses healing and chooses to die rather than live in
+          captivity, though an alternate variant appears in What If...?.
+        </p>
+        <p><span class="title"> Movies: </span>Black Panther.</p>
+        <p>
+          <span class="title"> TV Series: </span>
+          What If...? (alternate versions).
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          T'Challa, Ulysses Klaue, and Nakia.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Killmonger"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="shuriDialog" class="popUp">
+        <button id="shuriDialogclose" onclick="shuriClose()">x</button>
+        <h3>Shuri</h3>
+        <h4><span class="title">Superhero Name: </span> Black Panther</h4>
+        <p>
+          <span class="title"> About: </span>
+          T'Challa’s brilliant younger sister and Wakanda’s chief scientist and
+          inventor. After T'Challa’s death and her mother’s loss, she takes on
+          the Black Panther mantle to defend Wakanda against Namor and Talokan.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Black Panther, Avengers: Infinity
+          War, Avengers: Endgame, and Black Panther: Wakanda Forever.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          T'Challa, Queen Ramonda, Okoye, and Nakia.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Shuri"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="ramondaDialog" class="popUp">
+        <button id="ramondaDialogclose" onclick="ramondaClose()">x</button>
+        <h3>Queen Ramonda</h3>
+        <p>
+          <span class="title"> About: </span>
+          The Queen Mother of Wakanda and mother of T'Challa and Shuri, known
+          for her wisdom, dignity, and devotion to her family and people. She
+          drowns while saving Riri Williams during Namor’s attack on Wakanda in
+          Black Panther: Wakanda Forever.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Black Panther, Avengers: Endgame,
+          and Black Panther: Wakanda Forever.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          T'Challa, Shuri, and Okoye.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Ramonda"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="okoyeDialog" class="popUp">
+        <button id="okoyeDialogclose" onclick="okoyeClose()">x</button>
+        <h3>Okoye</h3>
+        <p>
+          <span class="title"> About: </span>
+          The fiercely loyal general of the Dora Milaje, Wakanda’s elite
+          all-female special forces. She defends the throne across multiple
+          crises and later leads the Midnight Angels after the Dora Milaje
+          reforms.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Black Panther, Avengers: Infinity
+          War, Avengers: Endgame, and Black Panther: Wakanda Forever.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          T'Challa, Shuri, Ayo, and Aneka.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Okoye"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="nakiaDialog" class="popUp">
+        <button id="nakiaDialogclose" onclick="nakiaClose()">x</button>
+        <h3>Nakia</h3>
+        <p>
+          <span class="title"> About: </span>
+          A skilled Wakandan War Dog and undercover spy with deep empathy and a
+          vision for helping others beyond Wakanda’s borders. She helps rescue
+          Shuri and later raises T'Challa’s son, Toussaint, in Haiti.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Black Panther and Black Panther:
+          Wakanda Forever.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          T'Challa, Shuri, Okoye, and Erik Killmonger.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Nakia"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="mbakuDialog" class="popUp">
+        <button id="mbakuDialogclose" onclick="mbakuClose()">x</button>
+        <h3>M'Baku</h3>
+        <p>
+          <span class="title"> About: </span>
+          The strong and principled leader of the Jabari Tribe, who initially
+          rivals T'Challa before becoming a trusted ally to Wakanda and its
+          royal family.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Black Panther, Avengers: Infinity
+          War, Avengers: Endgame, and Black Panther: Wakanda Forever.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          T'Challa, Shuri, and Okoye.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/M%27Baku"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="ayoDialog" class="popUp">
+        <button id="ayoDialogclose" onclick="ayoClose()">x</button>
+        <h3>Ayo</h3>
+        <p>
+          <span class="title"> About: </span>
+          A high-ranking warrior of the Dora Milaje who serves alongside Okoye
+          and plays a key role in tracking down Helmut Zemo alongside Bucky
+          Barnes and Sam Wilson.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Captain America: Civil War, Black
+          Panther, and Black Panther: Wakanda Forever.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          The Falcon and the Winter Soldier.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Okoye, Aneka, Bucky Barnes, and Sam Wilson.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Ayo"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="anekaDialog" class="popUp">
+        <button id="anekaDialogclose" onclick="anekaClose()">x</button>
+        <h3>Aneka</h3>
+        <p>
+          <span class="title"> About: </span>
+          A master combat instructor of the Dora Milaje who challenges
+          traditional limits and teams up with Ayo using the Midnight Angel
+          armor to rescue Nakia and fight for Wakanda.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Black Panther and Black Panther:
+          Wakanda Forever.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Ayo, Okoye, and Nakia.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Aneka"
+          >curious for more?</a
+        >
+      </dialog>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

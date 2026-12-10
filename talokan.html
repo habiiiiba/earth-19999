@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Talokan</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="talokan">
+    <h1>WELCOME TO TALOKAN</h1>
+
+    <div class="slider-wrapper">
+      <button class="arrow" onclick="prevCharacterSlide()">&#10094;</button>
+
+      <div class="characters">
+        <div class="character">
+          <img src="media/namora.jpeg" alt="Namora" onclick="namoraOpen()" />
+          <h3>NAMORA"</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/namor.jpeg" alt="Namor" onclick="namorOpen()" />
+          <h3>NAMOR</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/attuma.jpeg" alt="Attuma" onclick="attumaOpen()" />
+          <h3>ATTUMA</h3>
+        </div>
+      </div>
+
+      <div class="talokanPop">
+        <dialog id="namoraDialog" class="popUp">
+          <button id="namoraDialogclose" onclick="namoraClose()">x</button>
+          <h3>Namora</h3>
+          <p>
+            <span class="title"> About: </span>A fierce Talokanil warrior and
+            Namor's cousin who serves as one of his most loyal followers. She
+            strongly supports Namor's mission to protect Talokan and is willing
+            to fight anyone who threatens their underwater kingdom.
+          </p>
+          <p>
+            <span class="title"> Movies: </span>
+            Black Panther: Wakanda Forever.
+          </p>
+          <p>
+            <span class="title"> Related Characters: </span>
+            Namor, Attuma, and Shuri.
+          </p>
+          <a href="https://marvelcinematicuniverse.fandom.com/wiki/Namora">
+            curious for more?
+          </a>
+        </dialog>
+
+        <dialog id="namorDialog" class="popUp">
+          <button id="namorDialogclose" onclick="namorClose()">x</button>
+          <h3>Namor</h3>
+          <h4><span class="title">Superhero Name: </span>Namor</h4>
+          <p>
+            <span class="title"> About: </span>The powerful mutant ruler of
+            Talokan, an underwater civilization descended from an ancient
+            Mesoamerican people. Known as the Feathered Serpent God, he
+            possesses superhuman strength, the ability to breathe underwater,
+            and wings on his ankles that allow him to fly. He initially seeks to
+            protect Talokan by forming an alliance with Wakanda, but eventually
+            declares war against it.
+          </p>
+          <p>
+            <span class="title"> Movies: </span>
+            Black Panther: Wakanda Forever.
+          </p>
+          <p>
+            <span class="title"> Related Characters: </span>
+            Namora, Attuma, Shuri, and Queen Ramonda.
+          </p>
+          <a href="https://marvelcinematicuniverse.fandom.com/wiki/Namor">
+            curious for more?
+          </a>
+        </dialog>
+
+        <dialog id="attumaDialog" class="popUp">
+          <button id="attumaDialogclose" onclick="attumaClose()">x</button>
+          <h3>Attuma</h3>
+          <p>
+            <span class="title"> About: </span>A powerful Talokanil warrior and
+            military commander who serves Namor. He is a formidable fighter and
+            leads Talokan's forces into battle against Wakanda. Despite his
+            strength and ambition, he remains loyal to Namor and the protection
+            of their underwater kingdom.
+          </p>
+          <p>
+            <span class="title"> Movies: </span>
+            Black Panther: Wakanda Forever.
+          </p>
+          <p>
+            <span class="title"> Related Characters: </span>
+            Namor, Namora, and Shuri.
+          </p>
+          <a href="https://marvelcinematicuniverse.fandom.com/wiki/Attuma">
+            curious for more?
+          </a>
+        </dialog>
+      </div>
+
+      <button class="arrow" onclick="nextCharacterSlide()">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,993 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>USA</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="usa">
+    <img class="us" src="media/usaMap.jpeg" alt="" />
+
+    <h1>WELCOME TO USA</h1>
+
+    <button class="spider" onclick="initializeSlider('spider')">
+      SPIDER-MAN
+    </button>
+    <button class="daredevil" onclick="initializeSlider('dare')">
+      DAREDEVIL
+    </button>
+    <button class="ca" onclick="initializeSlider('captain')">
+      CAPTAIN AMERICA
+    </button>
+    <button class="hulk" onclick="initializeSlider('hulk')">HULK</button>
+    <button class="punisher" onclick="initializeSlider('punisher')">
+      THE PUNISHER
+    </button>
+    <button class="shield" onclick="initializeSlider('shield')">
+      S.H.I.E.L.D
+    </button>
+    <button class="ds" onclick="initializeSlider('DS')">DOCTOR STRANGE</button>
+    <button class="avengers" onclick="initializeSlider('avengers')">
+      THE AVENGERS
+    </button>
+
+    <div class="slider spider-slider">
+      <button class="close" onclick="closeSlider()">X</button>
+      <div class="slides">
+        <div class="spider-slide">
+          <img
+            src="media/spider-man.jpeg"
+            alt="spider-man"
+            onclick="spiderOpen()"
+          />
+          <h3>Peter Parker "SPIDER MAN"</h3>
+        </div>
+        <div class="spider-slide">
+          <img
+            src="media/mayParker.jpeg"
+            alt="may parker"
+            onclick="mayOpen()"
+          />
+          <h3>May Parker</h3>
+        </div>
+        <div class="spider-slide">
+          <img src="media/mj.jpeg" alt="MJ" onclick="mjOpen()" />
+          <h3>Michelle Jones "MJ"</h3>
+        </div>
+        <div class="spider-slide">
+          <img src="media/ned.jpeg" alt="Ned Leeds" onclick="nedOpen()" />
+          <h3>Ned Leeds</h3>
+        </div>
+        <div class="spider-slide">
+          <img
+            src="media/mysterio.jpeg"
+            alt="Mysterio"
+            onclick="mysterioOpen()"
+          />
+          <h3>Mysterio</h3>
+        </div>
+      </div>
+      <button class="prev" onclick="preSlide()">ᐸ</button>
+      <button class="next" onclick="nextSlide()">ᐳ</button>
+    </div>
+
+    <div class="slider dare-slider">
+      <button class="close" onclick="closeSlider()">X</button>
+      <div class="slides">
+        <div class="dare-slide">
+          <img src="media/matt.jpeg" alt="daredevil" onclick="dareOpen()" />
+          <h3>Matt Murdock "Daredevil"</h3>
+        </div>
+        <div class="dare-slide">
+          <img
+            src="media/nilson.jpeg"
+            alt="foggy nilson"
+            onclick="foggyOpen()"
+          />
+          <h3>Foggy Nilson</h3>
+        </div>
+        <div class="dare-slide">
+          <img
+            src="media/foggDare.jpeg"
+            alt="elektra"
+            onclick="elektraOpen()"
+          />
+          <h3>Elektra Natchios</h3>
+        </div>
+        <div class="dare-slide">
+          <img
+            src="media/wilson.jpeg"
+            alt="Willson Fisk"
+            onclick="fiskOpen()"
+          />
+          <h3>Wilson Fisk</h3>
+        </div>
+      </div>
+      <button class="prev" onclick="preSlide()">ᐸ</button>
+      <button class="next" onclick="nextSlide()">ᐳ</button>
+    </div>
+
+    <div class="slider captain-slider">
+      <button class="close" onclick="closeSlider()">X</button>
+      <div class="slides">
+        <div class="captain-slide">
+          <img src="media/clint.jpeg" alt="Hawkeye" onclick="hawkeyeOpen()" />
+          <h3>Clint Barton "Hawkeye"</h3>
+        </div>
+        <div class="captain-slide">
+          <img
+            src="media/steve.jpeg"
+            alt="Captain America"
+            onclick="caOpen()"
+          />
+          <h3>Steve Rogers "Captain America"</h3>
+        </div>
+        <div class="captain-slide">
+          <img src="media/bucky.jpeg" alt="Bucky" onclick="buckyOpen()" />
+          <h3>Bucky Barnes "Winter Soldier"</h3>
+        </div>
+        <div class="captain-slide">
+          <img src="media/samWilson.jpeg" alt="Sam Wilson" onclick="SwOpen()" />
+          <h3>Sam Wilson "Captain America"</h3>
+        </div>
+      </div>
+      <button class="prev" onclick="preSlide()">ᐸ</button>
+      <button class="next" onclick="nextSlide()">ᐳ</button>
+    </div>
+
+    <div class="slider hulk-slider">
+      <button class="close" onclick="closeSlider()">X</button>
+      <div class="slides">
+        <div class="hulk-slide">
+          <img src="media/bruce.jpeg" alt="hulk" onclick="hulkOpen()" />
+          <h3>Bruce Banner "Hulk"</h3>
+        </div>
+        <div class="hulk-slide">
+          <img
+            src="media/emily .jpeg"
+            alt="Emil Blonsky"
+            onclick="blonskyOpen()"
+          />
+          <h3>Emil Blonsky "Abomination"</h3>
+        </div>
+      </div>
+      <button class="prev" onclick="preSlide()">ᐸ</button>
+      <button class="next" onclick="nextSlide()">ᐳ</button>
+    </div>
+
+    <div class="slider punisher-slider">
+      <button class="close" onclick="closeSlider()">X</button>
+      <div class="slides">
+        <div class="punisher-slide">
+          <img
+            src="media/the punisher.jpeg"
+            alt=" The Punisher"
+            onclick="frankOpen()"
+          />
+          <h3>Frank Catle "The Punisher"</h3>
+        </div>
+        <div class="punisher-slide">
+          <img
+            src="media/jessicaJones.jpeg"
+            alt="Jessica Jones"
+            onclick="jjOpen()"
+          />
+          <h3>Jessica Jones</h3>
+        </div>
+        <div class="punisher-slide">
+          <img
+            src="media/kilgrave.jpeg"
+            alt="kilgrave"
+            onclick="kilgraveOpen()"
+          />
+          <h3>Kilgrave</h3>
+        </div>
+      </div>
+      <button class="prev" onclick="preSlide()">ᐸ</button>
+      <button class="next" onclick="nextSlide()">ᐳ</button>
+    </div>
+
+    <div class="slider shield-slider">
+      <button class="close" onclick="closeSlider()">X</button>
+      <div class="slides">
+        <div class="shield-slide">
+          <img src="media/nickfury.jpeg" alt="Nick Fury" onclick="furyOpen()" />
+          <h3>Nick Fury</h3>
+        </div>
+        <div class="shield-slide">
+          <img src="media/danny.jpeg" alt="Danny Rand" onclick="fistOpen()" />
+          <h3>Danny Rand "Iron Fist"</h3>
+        </div>
+        <div class="shield-slide">
+          <img src="media/lukeCage.jpeg" alt="Luke Cage" onclick="lukeOpen()" />
+          <h3>Luke Cage</h3>
+        </div>
+      </div>
+      <button class="prev" onclick="preSlide()">ᐸ</button>
+      <button class="next" onclick="nextSlide()">ᐳ</button>
+    </div>
+
+    <div class="slider DS-slider">
+      <button class="close" onclick="closeSlider()">X</button>
+      <div class="slides">
+        <div class="DS-slide">
+          <img
+            src="media/drstrange.jpeg"
+            alt="Dr. Stephen Strange"
+            onclick="strangeOpen()"
+          />
+          <h3>Dr. Stephen Strange</h3>
+        </div>
+        <div class="DS-slide">
+          <img src="media/wong.jpeg" alt="Wong" onclick="wongOpen()" />
+          <h3>Wong</h3>
+        </div>
+        <div class="DS-slide">
+          <img src="media/TAO.jpeg" alt="The Ancient One" onclick="taoOpen()" />
+          <h3>The Ancient One</h3>
+        </div>
+      </div>
+      <button class="prev" onclick="preSlide()">ᐸ</button>
+      <button class="next" onclick="nextSlide()">ᐳ</button>
+    </div>
+
+    <div class="slider avengers-slider">
+      <button class="close" onclick="closeSlider()">X</button>
+      <div class="slides">
+        <div class="avengers-slide">
+          <img
+            src="media/ironMan.jpeg"
+            alt="Iron Man"
+            onclick="ironManOpen()"
+          />
+          <h3>Tony Stark "Iron MAN"</h3>
+        </div>
+        <div class="avengers-slide">
+          <img
+            src="media/natashaAlive.jpeg"
+            alt="Black Widow"
+            onclick="natashaOpen()"
+          />
+          <h3>Natasha Romanoff "Black Widow"</h3>
+        </div>
+        <div class="avengers-slide">
+          <img
+            src="media/wanda.jpeg"
+            alt="Scarlet Witch"
+            onclick="wandaOpen()"
+          />
+          <h3>Wanda Maximoff "Scarlet Witch"</h3>
+        </div>
+        <div class="avengers-slide">
+          <img src="media/vision.jpeg" alt="Vision" onclick="visionOpen()" />
+          <h3>Vision</h3>
+        </div>
+        <div class="avengers-slide">
+          <img
+            src="media/yelena.jpeg"
+            alt="Yelena Belova"
+            onclick="yelenaOpen()"
+          />
+          <h3>Yelena Belova</h3>
+        </div>
+      </div>
+      <button class="prev" onclick="preSlide()">ᐸ</button>
+      <button class="next" onclick="nextSlide()">ᐳ</button>
+    </div>
+
+    <div class="spiderPop">
+      <dialog id="peterDialog" class="popUp">
+        <button id="peterDialogclose" onclick="spiderClose()">x</button>
+        <h3>Peter Parker</h3>
+        <h4><span class="title">Superhero Name: </span> Spider-Man</h4>
+        <p>
+          <span class="title"> About: </span> A teenager from Queens who gains
+          spider-like abilities afterbeing bitten by a radioactive spider and
+          becomes like Tony Stark’s son
+        </p>
+        <p>
+          <span class="title"> Movies: </span> Captain America: Civil War,
+          Spider-Man: Homecoming, Avengers: Infinity War, Avengers: Endgame,
+          Spider-Man: Far From Home, and Spider-Man: No Way Home.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span> TV Series: What If...?
+          (alternate versions).
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span> Tony Stark, May
+          Parker, MJ, Ned Leeds, and Doctor Strange.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Spider-Man"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="mayDialog" class="popUp">
+        <button id="mayDialogclose" onclick="mayClose()">x</button>
+        <h3>May Parker</h3>
+        <p>
+          <span class="title"> About: </span> Peter Parker’s aunt and guardian.
+          She supports Peter and encourages him to help others. She is killed by
+          Green Goblin’s pumpkin bomb in Spider-Man: No Way Home.
+        </p>
+        <p>
+          <span class="title"> Movies: </span> Spider-Man: Homecoming,
+          Spider-Man: Far From Home, and Spider-Man: No Way Home.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span> Peter Parker, Happy
+          Hogan, and Tony Stark.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/May_Parker"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="mjDialog" class="popUp">
+        <button id="mjDialogclose" onclick="mjClose()">x</button>
+        <h3>Michelle Jones (MJ)</h3>
+        <p>
+          <span class="title"> About: </span> Peter’s intelligent and sarcastic
+          classmate and girlfriend, who discovers his identity as Spider-Man.
+        </p>
+        <p>
+          <span class="title"> Movies: </span> Spider-Man: Homecoming,
+          Spider-Man: Far From Home, and Spider-Man: No Way Home
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Peter Parker and Ned Leeds.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Michelle_Jones"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="nedDialog" class="popUp">
+        <button id="nedDialogclose" onclick="nedClose()">x</button>
+        <h3>Ned Leeds</h3>
+        <p>
+          <span class="title"> About: </span> Peter’s best friend who discovers
+          his secret identity and helps him during his adventures.
+        </p>
+        <p>
+          <span class="title"> Movies: </span> Spider-Man: Homecoming,
+          Spider-Man: Far From Home, and Spider-Man: No Way Home
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Peter Parker and MJ.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Ned_Leeds"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="mysterioDialog" class="popUp">
+        <button id="mysterioDialogclose" onclick="mysterioClose()">x</button>
+        <h3>​Quentin Beck</h3>
+        <h4><span class="title">Villain Name: </span> Mysterio</h4>
+        <p>
+          <span class="title"> About: </span> A former Stark Industries employee
+          who uses advanced technology and illusions to pretend to be a
+          superhero. He is shot by one of his own drones and dies in Spider-Man:
+          Far From Home.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>
+          Spider-Man: Far From Home.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Peter Parker, Tony Stark, and Nick Fury.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Mysterio"
+          >curious for more?</a
+        >
+      </dialog>
+    </div>
+
+    <div class="darePop">
+      <dialog id="dareDialog" class="popUp">
+        <button id="dareDialogclose" onclick="dareClose()">x</button>
+        <h3>Matthew Michael Murdock</h3>
+        <h4><span class="title">Superhero Name: </span> Daredevil</h4>
+        <p>
+          <span class="title"> About: </span> A blind lawyer from Hell’s Kitchen
+          who uses his enhanced senses and fighting skills to fight crime.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>
+          Spider-Man: No Way Home.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span> Daredevil, The Defenders,
+          She-Hulk: Attorney at Law, Echo, and Daredevil: Born Again.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span> Foggy Nelson, Karen
+          Page, Elektra Natchios, and Wilson Fisk.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Daredevil"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="foggyDialog" class="popUp">
+        <button id="foggyDialogclose" onclick="foggyClose()">x</button>
+        <h3>Foggy Nelson</h3>
+        <p>
+          <span class="title"> About: </span> Matt Murdock’s best friend and law
+          partner. He is killed by Bullseye in Daredevil: Born Again.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          Daredevil, The Defenders, and Daredevil: Born Again.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Matt Murdock, Karen Page, and Wilson Fisk.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Foggy_Nelson"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="elektraDialog" class="popUp">
+        <button id="elektraDialogclose" onclick="elektraClose()">x</button>
+        <h3>​Elektra Natchios</h3>
+        <p>
+          <span class="title"> About: </span> A highly trained assassin and Matt
+          Murdock’s former love interest. She is presumed dead after the Midland
+          Circle building collapses on her in The Defenders.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          Daredevil and The Defenders
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Matt Murdock, Stick, and Wilson Fisk.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Elektra"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="fiskDialog" class="popUp">
+        <button id="fiskDialogclose" onclick="fiskClose()">x</button>
+        <h3>​Wilson Fisk</h3>
+        <h4><span class="title">Villain Name: </span> Kingpin</h4>
+        <p>
+          <span class="title"> About: </span>
+          A powerful businessman and crime lord who controls much of New York’s
+          criminal world.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          Daredevil, Hawkeye, Echo, and Daredevil: Born Again.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Matt Murdock, Maya Lopez, Vanessa Fisk, and Bullseye.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Kingpin"
+          >curious for more?</a
+        >
+      </dialog>
+    </div>
+
+    <div class="capPop">
+      <dialog id="hawkeyeDialog" class="popUp">
+        <button id="hawkeyeDialogclose" onclick="hawkeyeClose()">x</button>
+        <h3>Clint Barton</h3>
+        <h4><span class="title">Superhero Name: </span> Hawkeye</h4>
+        <p>
+          <span class="title"> About: </span>
+          A skilled archer and former S.H.I.E.L.D. agent who fights alongside
+          the Avengers
+        </p>
+        <p>
+          <span class="title"> Movies: </span> Thor, The Avengers, Avengers: Age
+          of Ultron, Captain America: Civil War, and Avengers: Endgame.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          Hawkeye
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Natasha Romanoff, Kate Bishop, and Wanda Maximoff
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Hawkeye"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="caDialog" class="popUp">
+        <button id="caDialogclose" onclick="caClose()">x</button>
+        <h3>Steve Rogers</h3>
+        <h4><span class="title">Superhero Name: </span> Captain America</h4>
+        <p>
+          <span class="title"> About: </span>A World War II soldier who becomes
+          a super-soldier, fights for justice, and leads the Avengers. He
+          survives the events of Avengers: Endgame and chooses to live in the
+          past with Peggy Carter.
+        </p>
+        <p>
+          <span class="title"> Movies: </span> Captain America: The First
+          Avenger, The Avengers, Captain America: The Winter Soldier, Avengers:
+          Age of Ultron, Captain America: Civil War, Avengers: Infinity War, and
+          Avengers: Endgame.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Bucky Barnes, Peggy Carter, Sam Wilson, and Tony Stark.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Steve_Rogers"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="buckyDialog" class="popUp">
+        <button id="buckyDialogclose" onclick="buckyClose()">x</button>
+        <h3>Bucky Barnes</h3>
+        <h4><span class="title">Superhero Name: </span> Winter Soldier</h4>
+        <p>
+          <span class="title"> About: </span> Steve Rogers’ best friend who was
+          captured and brainwashed into becoming a HYDRA assassin.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Captain America: The First
+          Avenger, Captain America: The Winter Soldier, Captain America: Civil
+          War, Black Panther, Avengers: Infinity War, and Avengers: Endgame.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          The Falcon and the Winter Soldier.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Steve Rogers, Sam Wilson, and Natasha Romanoff
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Winter_Soldier"
+          >curious for more?</a
+        >
+      </dialog>
+      <dialog id="SwDialog" class="popUp">
+        <button id="SwDialogclose" onclick="SwClose()">x</button>
+        <h3>Sam Wilson</h3>
+        <h4><span class="title">Superhero Name: </span> Captain America</h4>
+        <p>
+          <span class="title"> About: </span> A former Air Force rescue soldier
+          who becomes Steve Rogers’ close friend and eventually takes over the
+          Captain America title.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Captain America: The Winter
+          Soldier, Avengers: Age of Ultron, Ant-Man,Captain America: Civil War,
+          Avengers: Infinity War, Avengers: Endgame, and Captain America: Brave
+          New World.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          The Falcon and the Winter Soldier.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Steve Rogers, Bucky Barnes, and Joaquin Torres
+        </p>
+        <a
+          href="https://marvelcinematicuniverse.fandom.com/wiki/Captain_America"
+          >curious for more?</a
+        >
+      </dialog>
+    </div>
+
+    <div class="hulkPop">
+      <dialog id="hulkDialog" class="popUp">
+        <button id="hulkDialogclose" onclick="hulkClose()">x</button>
+        <h3>Bruce Banner</h3>
+        <h4><span class="title">Superhero Name: </span> Hulk</h4>
+        <p>
+          <span class="title"> About: </span>
+          A scientist who transforms into a powerful green creature whenever he
+          becomes angry, and later learns to combine his intelligence with
+          Hulk’s strength.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>The Incredible Hulk, The Avengers,
+          Iron Man 3, Avengers: Age of Ultron, Thor: Ragnarok, Avengers:
+          Infinity War, Avengers: Endgame, and Shang-Chi and the Legend of the
+          Ten Rings.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          She-Hulk: Attorney at Law
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Tony Stark, Natasha Romanoff, and Jennifer Walters
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Hulk"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="blonskyDialog" class="popUp">
+        <button id="blonskyDialogclose" onclick="blonskyClose()">x</button>
+        <h3>Emil Blonsky</h3>
+        <h4><span class="title">Villain Name: </span> Abomination</h4>
+        <p>
+          <span class="title"> About: </span>A soldier who receives a
+          super-soldier serum and becomes a monstrous creature after combining
+          it with Hulk’s blood.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>
+          The Incredible Hulk and Shang-Chi and the Legend of the Ten Rings
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          She-Hulk: Attorney at Law
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Bruce Banner and Jennifer Walters
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Abomination"
+          >curious for more?</a
+        >
+      </dialog>
+    </div>
+
+    <div class="punisherPop">
+      <dialog id="frankDialog" class="popUp">
+        <button id="frankDialogclose" onclick="frankClose()">x</button>
+        <h3>Frank Castle</h3>
+        <h4><span class="title">Superhero Name: </span> The Punisher</h4>
+        <p>
+          <span class="title"> About: </span> A former Marine whose family is
+          murdered, leading him to become a vigilante who hunts criminals and
+          seeks revenge.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>
+          Spider-Man: Brand new day.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          Daredevil and The Punisher.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Matt Murdock, Karen Page, and Micro
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Punisher"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="jjDialog" class="popUp">
+        <button id="jjDialogclose" onclick="jjClose()">x</button>
+        <h3>Jessica Jones</h3>
+        <p>
+          <span class="title"> About: </span>A private investigator with
+          superhuman strength who struggles with her past and tries to protect
+          innocent people.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          Jessica Jones and The Defenders
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Luke Cage, Kilgrave, Trish Walker, and Matt Murdock.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Jessica_Jones"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="kilgraveDialog" class="popUp">
+        <button id="kilgraveDialogclose" onclick="kilgraveClose()">x</button>
+        <h3>Kevin Thompson</h3>
+        <h4><span class="title">Villain Name: </span> Kilgrave</h4>
+        <p>
+          <span class="title"> About: </span>
+          A manipulative villain who can control people through verbal commands.
+          He is killed by Jessica Jones, who breaks his neck.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          Jessica Jones.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Jessica Jones and Trish Walker.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Kilgrave"
+          >curious for more?</a
+        >
+      </dialog>
+    </div>
+
+    <div class="shieldPop">
+      <dialog id="furyDialog" class="popUp">
+        <button id="furyDialogclose" onclick="furyClose()">x</button>
+        <h3>Nick Fury</h3>
+        <p>
+          <span class="title"> About: </span>The former director of S.H.I.E.L.D.
+          and the person responsible for bringing the Avengers together.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Iron Man, Iron Man 2, Thor, The
+          Avengers, Captain America: The Winter Soldier, Avengers: Age of
+          Ultron, Avengers: Infinity War, Captain Marvel, and Spider-Man: Far
+          From Home.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          Secret Invasion.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Captain Marvel, Tony Stark, Steve Rogers, and Maria Hill
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Nick_Fury"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="fistDialog" class="popUp">
+        <button id="fistDialogclose" onclick="fistClose()">x</button>
+        <h3>Daniel Thomas Rand</h3>
+        <h4><span class="title">Superhero Name: </span> Iron Fist</h4>
+        <p>
+          <span class="title"> About: </span>A billionaire martial artist who
+          gains mystical powers after training in the city of K’un-Lun
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          Iron Fist and The Defenders.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Luke Cage, Colleen Wing, and Matt Murdock.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Iron_Fist"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="lukeDialog" class="popUp">
+        <button id="lukeDialogclose" onclick="lukeClose()">x</button>
+        <h3>Luke Cage</h3>
+        <p>
+          <span class="title"> About: </span>A man with superhuman strength and
+          nearly unbreakable skin who becomes a hero protecting Harlem.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          Jessica Jones, Luke Cage, and The Defenders
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Jessica Jones, Danny Rand, and Misty Knight.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Luke_Cage"
+          >curious for more?</a
+        >
+      </dialog>
+    </div>
+
+    <div class="dsPop">
+      <dialog id="strangeDialog" class="popUp">
+        <button id="strangeDialogclose" onclick="strangeClose()">x</button>
+        <h3>Stephen Strange</h3>
+        <h4><span class="title">Superhero Name: </span> Doctor Strange</h4>
+        <p>
+          <span class="title"> About: </span>A brilliant surgeon who loses the
+          use of his hands after an accident and becomes a powerful Master of
+          the Mystic Arts.
+        </p>
+        <p>
+          <span class="title"> Movies: </span> Doctor Strange, Thor: Ragnarok,
+          Avengers: Infinity War, Avengers: Endgame, Spider-Man: No Way Home,
+          and Doctor Strange in the Multiverse of Madness
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Wong, The Ancient One, Peter Parker, and Wanda Maximoff.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Doctor_Strange"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="wongDialog" class="popUp">
+        <button id="wongDialogclose" onclick="wongClose()">x</button>
+        <h3>Wong</h3>
+        <p>
+          <span class="title"> About: </span>A powerful sorcerer and Doctor
+          Strange’s close ally who eventually becomes the Sorcerer Supreme.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Doctor Strange, Avengers: Infinity
+          War, Avengers: Endgame, Shang-Chi and the Legend of the Ten Rings,
+          Spider-Man: No Way Home, and Doctor Strange in the Multiverse of
+          Madness.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          She-Hulk: Attorney at Law
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Doctor Strange, The Ancient One, and Abomination.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Wong"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="taoDialog" class="popUp">
+        <button id="taoDialogclose" onclick="taoClose()">x</button>
+        <h3>​The Ancient One</h3>
+        <p>
+          <span class="title"> About: </span>The former Sorcerer Supreme and
+          Stephen Strange’s teacher. She is mortally wounded by Kaecilius and
+          later dies in the hospital after accepting that her time has come.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>
+          Doctor Strange and Avengers: Endgame
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Doctor Strange, Wong, and Mordo.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Ancient_One"
+          >curious for more?</a
+        >
+      </dialog>
+    </div>
+
+    <div class="avengersPop">
+      <dialog id="ironManDialog" class="popUp">
+        <button id="ironManDialogclose" onclick="ironManClose()">x</button>
+        <h3>Tony Stark</h3>
+        <h4><span class="title">Superhero Name: </span> Iron Man</h4>
+        <p>
+          <span class="title"> About: </span>A genius billionaire and inventor
+          who builds a powerful suit of armor and becomes one of the founding
+          Avengers. He dies from the injuries caused by using the Infinity
+          Stones to defeat Thanos
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Iron Man, The Incredible Hulk,
+          Iron Man 2, The Avengers, Iron Man 3, Avengers: Age of Ultron, Captain
+          America: Civil War, Spider-Man: Homecoming, Avengers: Infinity War,
+          and Avengers: Endgame
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Peter Parker, Pepper Potts, Steve Rogers, and Bruce Banner.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Iron_Man"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="natashaDialog" class="popUp">
+        <button id="natashaDialogclose" onclick="natashaClose()">x</button>
+        <h3>Natasha Romanoff</h3>
+        <h4><span class="title">Superhero Name: </span> Black Widow</h4>
+        <p>
+          <span class="title"> About: </span>A former Russian spy and highly
+          trained assassin who becomes an important member of the Avengers. She
+          sacrifices herself on Vormir so Clint Barton can obtain the Soul
+          Stone.
+        </p>
+        <p>
+          <span class="title"> Movies: </span> Iron Man 2, The Avengers, Captain
+          America: The Winter Soldier, Avengers: Age of Ultron, Captain America:
+          Civil War Black Widow, Avengers: Infinity War, and Avengers: Endgame.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Clint Barton, Yelena Belova, Steve Rogers, and Nick Fury.
+        </p>
+        <a
+          href="https://marvelcinematicuniverse.fandom.com/wiki/Natasha_Romanoff"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="wandaDialog" class="popUp">
+        <button id="wandaDialogclose" onclick="wandaClose()">x</button>
+        <h3>​Wanda Maximoff</h3>
+        <h4><span class="title">Superhero Name: </span> Scarlet Witch</h4>
+        <p>
+          <span class="title"> About: </span>A powerful magic user who can
+          manipulate reality and minds. She is seemingly crushed when Mount
+          Wundagore collapses in Doctor Strange in the Multiverse of Madness,
+          though her death is not confirmed.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Captain America: The Winter
+          Soldier, Avengers: Age of Ultron, Captain America: Civil War,
+          Avengers: Infinity War, Avengers: Endgame, and Doctor Strange in the
+          Multiverse of Madness.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          WandaVision
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Vision, Pietro Maximoff, and Doctor Strange
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Scarlet_Witch"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="visionDialog" class="popUp">
+        <button id="visionDialogclose" onclick="visionClose()">x</button>
+        <h3>​Vision</h3>
+        <p>
+          <span class="title"> About: </span>An android created with the Mind
+          Stone, combining advanced technology and artificial intelligence. The
+          original Vision is killed by Thanos when he removes the Mind Stone.
+          Wanda had also destroyed the Stone earlier, but Thanos reversed time.
+          A new version called White Vision is later reactivated.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Avengers: Age of Ultron, Captain
+          America: Civil War, and Avengers: Infinity War
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          WandaVision
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Wanda Maximoff, Tony Stark, and Ultron
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Vision"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="yelenaDialog" class="popUp">
+        <button id="yelenaDialogclose" onclick="yelenaClose()">x</button>
+        <h3>Yelena Belova</h3>
+        <p>
+          <span class="title"> About: </span>A highly trained Russian assassin
+          who was raised alongside Natasha Romanoff as her sister. After
+          Natasha’s death, Yelena seeks to understand what happened to her.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>
+          Black Widow and Thunderbolts
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          Hawkeye
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Natasha Romanoff, Alexei Shostakov, and Kate Bishop
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Black_Widow"
+          >curious for more?</a
+        >
+      </dialog>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

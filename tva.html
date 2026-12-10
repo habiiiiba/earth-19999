@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TVA</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="tvaPage">
+    <h1>WELCOME TO Time Variance Authority</h1>
+
+    <div class="slider-wrapper">
+      <button class="arrow" onclick="prevCharacterSlide()">&#10094;</button>
+
+      <div class="characters">
+        <div class="character">
+          <img src="media/lokitva.jpeg" alt="Loki" onclick="tvaLokiOpen()" />
+          <h3>LOKI</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/sylvie.jpeg" alt="Sylvie" onclick="sylvieOpen()" />
+          <h3>SYLVIE</h3>
+        </div>
+
+        <div class="character">
+          <img
+            src="media/theTimekeepers.jpeg"
+            alt="The Time-Keepers"
+            onclick="timeKeepersOpen()"
+          />
+          <h3>THE TIME-KEEPERS</h3>
+        </div>
+
+        <div class="character">
+          <img
+            src="media/mobius.jpeg"
+            alt="Mobius M. Mobius"
+            onclick="mobiusOpen()"
+          />
+          <h3>MOBIUS M. MOBIUS</h3>
+        </div>
+
+        <div class="character">
+          <img
+            src="media/victorTimely.jpeg"
+            alt="Victor Timely"
+            onclick="timelyOpen()"
+          />
+          <h3>VICTOR TIMELY</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/OB.jpeg" alt="O.B" onclick="obOpen()" />
+          <h3>OUROBOROS / O.B</h3>
+        </div>
+
+        <div class="character">
+          <img
+            src="media/heWhoRemains.jpeg"
+            alt="He Who Remains"
+            onclick="heWhoRemainsOpen()"
+          />
+          <h3>HE WHO REMAINS</h3>
+        </div>
+
+        <div class="character">
+          <img
+            src="media/missMinutes.jpeg"
+            alt="Miss Minutes"
+            onclick="missMinutesOpen()"
+          />
+          <h3>MISS MINUTES</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/casey.jpeg" alt="Casey" onclick="caseyOpen()" />
+          <h3>CASEY</h3>
+        </div>
+
+        <div class="character">
+          <img
+            src="media/renslayer.jpeg"
+            alt="Ravonna Renslayer"
+            onclick="renslayerOpen()"
+          />
+          <h3>RAVONNA RENSLAYER</h3>
+        </div>
+      </div>
+
+      <button class="arrow" onclick="nextCharacterSlide()">&#10095;</button>
+    </div>
+
+    <div class="tvaPop">
+      <dialog id="sylvieDialog" class="popUp">
+        <button id="sylvieDialogclose" onclick="sylvieClose()">x</button>
+        <h3>Sylvie</h3>
+        <p>
+          <span class="title"> About: </span>
+          A Loki variant from an alternate timeline who was taken from her home
+          as a child by the TVA and spent years on the run from them. Driven to
+          free timelines from the Sacred Timeline’s control, she kills He Who
+          Remains at the Citadel at the End of Time and later helps Loki
+          stabilize the branching multiverse.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          Loki.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Loki Laufeyson, Mobius M. Mobius, He Who Remains, and Ravonna
+          Renslayer.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Sylvie"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="tvaLokiDialog" class="popUp">
+        <button id="tvaLokiDialogclose" onclick="tvaLokiClose()">x</button>
+        <h3>Loki</h3>
+        <h4>
+          <span class="title">Superhero Name: </span> God of Stories (formerly
+          Villain Name: Loki)
+        </h4>
+        <p>
+          <span class="title"> About: </span>
+          The 2012 variant of Loki who escapes with the Tesseract during the
+          time heist and is captured by the TVA. Over his journey through time
+          and branches, he learns to care for others and ultimately takes on the
+          burden of holding and nurturing the dying multiverse timelines
+          together as the God of Stories.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>The Avengers and Avengers: Endgame
+          (2012 alternate timeline).
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          Loki and What If...? (alternate versions).
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Sylvie, Mobius M. Mobius, Ouroboros, and He Who Remains.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Loki"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="timeKeepersDialog" class="popUp">
+        <button id="timeKeepersDialogclose" onclick="timeKeepersClose()">
+          x
+        </button>
+        <h3>The Time-Keepers</h3>
+        <p>
+          <span class="title"> About: </span>
+          Three towering mystical beings presented by the TVA as the creators of
+          the Sacred Timeline and guardians of temporal order. They are later
+          revealed to be mindless androids created by He Who Remains as puppets
+          to maintain the illusion of the TVA’s origin, and they are decapitated
+          by Sylvie during the uprising at the TVA.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          Loki.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          He Who Remains, Ravonna Renslayer, Miss Minutes, and Sylvie.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Time-Keepers"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="timelyDialog" class="popUp">
+        <button id="timelyDialogclose" onclick="timelyClose()">x</button>
+        <h3>Victor Timely</h3>
+        <p>
+          <span class="title"> About: </span>
+          A shy, eccentric early-20th-century inventor and variant of He Who
+          Remains who lives in Wisconsin and develops advanced temporal
+          technology ahead of his time. He is briefly spaghettified when a
+          temporal loom fails before being pulled back into the reconstructed
+          multiverse timeline.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          Loki.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          He Who Remains, Loki Laufeyson, Ouroboros, and Ravonna Renslayer.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Victor_Timely"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="heWhoRemainsDialog" class="popUp">
+        <button id="heWhoRemainsDialogclose" onclick="heWhoRemainsClose()">
+          x
+        </button>
+        <h3>He Who Remains</h3>
+        <h4><span class="title">Villain Name: </span> He Who Remains</h4>
+        <p>
+          <span class="title"> About: </span>
+          A brilliant scientist from the 31st century who discovered the
+          multiverse, fought a devastating multiversal war against his own
+          variants, and ended it by isolating a single Sacred Timeline through
+          the TVA. He is stabbed and killed by Sylvie at the end of his life at
+          the Citadel at the End of Time.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          Loki.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Sylvie, Victor Timely, Miss Minutes, and Kang variants.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/He_Who_Remains"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="missMinutesDialog" class="popUp">
+        <button id="missMinutesDialogclose" onclick="missMinutesClose()">
+          x
+        </button>
+        <h3>Miss Minutes</h3>
+        <p>
+          <span class="title"> About: </span>
+          The cheerful, clock-faced artificial intelligence mascot and assistant
+          of the TVA who guides newcomers and manages secret data. Serving He
+          Who Remains’ agenda, she turns against Loki and Mobius before being
+          deactivated when the temporal core is repaired and the multiverse is
+          restructured.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          Loki.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          He Who Remains, Ravonna Renslayer, Loki Laufeyson, and Mobius M.
+          Mobius.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Miss_Minutes"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="caseyDialog" class="popUp">
+        <button id="caseyDialogclose" onclick="caseyClose()">x</button>
+        <h3>Casey</h3>
+        <p>
+          <span class="title"> About: </span>
+          A quirky, observant TVA clerk and desk worker who handles intake
+          paperwork and accidentally leaves the Tesseract inside a desk drawer.
+          After the TVA’s restructuring, he remains working at the agency in the
+          new multiversal era.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          Loki.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Loki Laufeyson, Mobius M. Mobius, and Ouroboros.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Casey"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="mobiusDialog" class="popUp">
+        <button id="mobiusDialogclose" onclick="mobiusClose()">x</button>
+        <h3>Mobius M. Mobius</h3>
+        <p>
+          <span class="title"> About: </span>
+          A sharp, empathetic TVA analyst who recruits the 2012 Loki variant to
+          track down Sylvie and uncovers the truth behind the TVA’s creation.
+          After the multiverse is restored, he leaves the TVA to experience a
+          normal life on the Sacred Timeline while keeping watch from afar.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          Loki.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Loki Laufeyson, Sylvie, Ouroboros, and Ravonna Renslayer.
+        </p>
+        <a
+          href="https://marvelcinematicuniverse.fandom.com/wiki/Mobius_M._Mobius"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="obDialog" class="popUp">
+        <button id="obDialogclose" onclick="obClose()">x</button>
+        <h3>Ouroboros / O.B.</h3>
+        <p>
+          <span class="title"> About: </span>
+          The brilliant, resourceful chief engineer and repair technician of the
+          TVA who wrote the agency’s manuals and builds temporal devices.
+          Working alongside Loki and Victor Timely, he helps stabilize the
+          temporal loom and leads the TVA’s technical operations in the new
+          multiverse.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          Loki.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Loki Laufeyson, Mobius M. Mobius, Victor Timely, and Casey.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Ouroboros"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="renslayerDialog" class="popUp">
+        <button id="renslayerDialogclose" onclick="renslayerClose()">x</button>
+        <h3>Ravonna Renslayer</h3>
+        <h4><span class="title">Villain Name: </span> Ravonna Renslayer</h4>
+        <p>
+          <span class="title"> About: </span>
+          A former high-school vice principal turned high-ranking TVA judge who
+          enforces the Sacred Timeline while originally unaware of her true past
+          with He Who Remains. Seeking power and answers across timelines, she
+          is consumed by Alioth in the Void after confronting Miss Minutes and
+          Sylvie.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          Loki.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          He Who Remains, Mobius M. Mobius, Sylvie, and Miss Minutes.
+        </p>
+        <a
+          href="https://marvelcinematicuniverse.fandom.com/wiki/Ravonna_Renslayer"
+          >curious for more?</a
+        >
+      </dialog>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

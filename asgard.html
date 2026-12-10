@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Asgard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="asgard">
+    <h1>WELCOME TO ASGARD</h1>
+
+    <div class="slider-wrapper">
+      <button class="arrow" onclick="prevCharacterSlide()">&#10094;</button>
+
+      <div class="characters">
+        <div class="character">
+          <img src="media/thor.jpeg" alt="Thor" onclick="thorOpen()" />
+          <h3>THOR ODINSON</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/lokiasgard.jpeg" alt="Loki" onclick="lokiOpen()" />
+          <h3>LOKI LAUFEYSON</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/hela.jpeg" alt="Hela" onclick="helaOpen()" />
+          <h3>HELA</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/odin.jpeg" alt="Odin" onclick="odinOpen()" />
+          <h3>ODIN</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/frigga.jpeg" alt="Frigga" onclick="friggaOpen()" />
+          <h3>FRIGGA</h3>
+        </div>
+
+        <div class="character">
+          <img
+            src="media/heimdall.jpeg"
+            alt="Heimdall"
+            onclick="heimdallOpen()"
+          />
+          <h3>HEIMDALL</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/korg.jpeg" alt="Korg" onclick="korgOpen()" />
+          <h3>KORG</h3>
+        </div>
+
+        <div class="character">
+          <img
+            src="media/valkyrie.jpeg"
+            alt="Valkyrie"
+            onclick="valkyrieOpen()"
+          />
+          <h3>VALKYRIE</h3>
+        </div>
+
+        <div class="character">
+          <img
+            src="media/janefoster.jpeg"
+            alt="Jane Foster"
+            onclick="janeOpen()"
+          />
+          <h3>JANE FOSTER</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/laufey.jpeg" alt="Laufey" onclick="laufeyOpen()" />
+          <h3>LAUFEY</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/surture.jpeg" alt="Surtur" onclick="surturOpen()" />
+          <h3>SURTUR</h3>
+        </div>
+      </div>
+
+      <button class="arrow" onclick="nextCharacterSlide()">&#10095;</button>
+    </div>
+
+    <div class="asgardPop">
+      <dialog id="thorDialog" class="popUp">
+        <button id="thorDialogclose" onclick="thorClose()">x</button>
+        <h3>Thor Odinson</h3>
+        <h4><span class="title">Superhero Name: </span> Thor</h4>
+        <p>
+          <span class="title"> About: </span>
+          The Asgardian god of thunder and rightful heir to the throne of Asgard
+          who wields the enchanted hammer Mjolnir and later the axe
+          Stormbreaker. Over his journey, he loses much of his family and home,
+          eventually leaving Asgard in the care of Valkyrie to travel the cosmos
+          and find his own purpose.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Thor, The Avengers, Thor: The Dark
+          World, Avengers: Age of Ultron, Thor: Ragnarok, Avengers: Infinity
+          War, Avengers: Endgame, and Thor: Love and Thunder.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          What If...? (alternate versions).
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Loki Laufeyson, Odin, Frigga, Heimdall, Valkyrie, and Jane Foster.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Thor"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="lokiDialog" class="popUp">
+        <button id="lokiDialogclose" onclick="lokiClose()">x</button>
+        <h3>Loki Laufeyson</h3>
+        <h4>
+          <span class="title">Villain Name: </span> Loki (later an anti-hero /
+          God of Stories)
+        </h4>
+        <p>
+          <span class="title"> About: </span>
+          Thor’s adoptive brother and the Frost Giant prince who becomes the
+          Asgardian god of mischief. After years of rivalry and betrayal, he is
+          strangled to death by Thanos at the beginning of Avengers: Infinity
+          War while trying to protect Thor, though an alternate variant from
+          2012 escapes with the Tesseract and eventually sacrifices himself in
+          his TV series to hold the multiverse timelines together as the God of
+          Stories.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Thor, The Avengers, Thor: The Dark
+          World, Thor: Ragnarok, Avengers: Infinity War, and Avengers: Endgame.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          Loki and What If...? (alternate versions).
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Thor Odinson, Odin, Frigga, and Sylvie.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Loki"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="odinDialog" class="popUp">
+        <button id="odinDialogclose" onclick="odinClose()">x</button>
+        <h3>Odin</h3>
+        <p>
+          <span class="title"> About: </span>
+          The wise and powerful Allfather and former king of Asgard who guided
+          the realm for millennia and raised Thor and Loki. After his banishment
+          ends in Thor: Ragnarok, he passes away peacefully on a cliff in Norway
+          after telling his sons about their sister Hela.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Thor, Thor: The Dark World, and
+          Thor: Ragnarok.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Thor Odinson, Loki Laufeyson, Frigga, and Hela.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Odin"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="friggaDialog" class="popUp">
+        <button id="friggaDialogclose" onclick="friggaClose()">x</button>
+        <h3>Frigga</h3>
+        <p>
+          <span class="title"> About: </span>
+          The Queen of Asgard, wife of Odin, and adoptive mother of Loki who
+          possesses skill in magic and deep care for her family. She is killed
+          by Kurse in Thor: The Dark World while protecting Jane Foster from
+          Malekith’s forces.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Thor, Thor: The Dark World, and
+          Avengers: Endgame (past timeline).
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Odin, Thor Odinson, and Loki Laufeyson.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Frigga"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="heimdallDialog" class="popUp">
+        <button id="heimdallDialogclose" onclick="heimdallClose()">x</button>
+        <h3>Heimdall</h3>
+        <p>
+          <span class="title"> About: </span>
+          The all-seeing, all-hearing gatekeeper of the Bifrost Bridge and a
+          fiercely loyal protector of Asgard and its citizens. He is stabbed and
+          killed by Thanos aboard the Statesman at the start of Avengers:
+          Infinity War right after sending Hulk to Earth.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Thor, Thor: The Dark World,
+          Avengers: Age of Ultron, Thor: Ragnarok, and Avengers: Infinity War.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Thor Odinson, Odin, and Valkyrie.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Heimdall"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="valkyrieDialog" class="popUp">
+        <button id="valkyrieDialogclose" onclick="valkyrieClose()">x</button>
+        <h3>Valkyrie</h3>
+        <h4><span class="title">Superhero Name: </span> King Valkyrie</h4>
+        <p>
+          <span class="title"> About: </span>
+          The last surviving member of the fallen Valkyrie warrior order who
+          drinks to forget her past on Sakaar before joining Thor to stop Hela.
+          She later becomes the king of New Asgard on Earth.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Thor: Ragnarok, Avengers: Endgame,
+          Thor: Love and Thunder, and The Marvels.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          What If...? (alternate versions).
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Thor Odinson, Heimdall, and Jane Foster.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Valkyrie"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="helaDialog" class="popUp">
+        <button id="helaDialogclose" onclick="helaClose()">x</button>
+        <h3>Hela</h3>
+        <h4><span class="title">Villain Name: </span> Hela</h4>
+        <p>
+          <span class="title"> About: </span>
+          Odin’s firstborn child and the Asgardian goddess of death who was
+          imprisoned for centuries before returning to conquer Asgard. She is
+          destroyed along with Asgard itself when Surtur pierces the realm
+          during Ragnarok in Thor: Ragnarok.
+        </p>
+        <p><span class="title"> Movies: </span>Thor: Ragnarok.</p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Odin, Thor Odinson, Loki Laufeyson, and Surtur.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Hela"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="surturDialog" class="popUp">
+        <button id="surturDialogclose" onclick="surturClose()">x</button>
+        <h3>Surtur</h3>
+        <h4><span class="title">Villain Name: </span> Surtur</h4>
+        <p>
+          <span class="title"> About: </span>
+          A massive and ancient fire demon from Muspelheim prophesied to bring
+          about Ragnarok and destroy Asgard. After being revived with the
+          Eternal Flame in Thor: Ragnarok, he grows to giant size and destroys
+          Asgard along with Hela.
+        </p>
+        <p><span class="title"> Movies: </span>Thor: Ragnarok.</p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Thor Odinson, Loki Laufeyson, and Hela.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Surtur"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="janeDialog" class="popUp">
+        <button id="janeDialogclose" onclick="janeClose()">x</button>
+        <h3>Jane Foster</h3>
+        <h4><span class="title">Superhero Name: </span> Mighty Thor</h4>
+        <p>
+          <span class="title"> About: </span>
+          An astrophysicist whose research into cosmic phenomena connects her
+          with Thor, and who later returns to New Asgard while battling terminal
+          cancer. Wielding a reformed Mjolnir as Mighty Thor, she helps defeat
+          Gorr before passing away peacefully in Thor’s arms after expending her
+          energy.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Thor, Thor: The Dark World, and
+          Thor: Love and Thunder.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          What If...? (alternate versions).
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Thor Odinson, Valkyrie, and Darcy Lewis.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Jane_Foster"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="laufeyDialog" class="popUp">
+        <button id="laufeyDialogclose" onclick="laufeyClose()">x</button>
+        <h3>Laufey</h3>
+        <h4><span class="title">Villain Name: </span> Laufey</h4>
+        <p>
+          <span class="title"> About: </span>
+          The ruler of the Frost Giants of Jotunheim and Loki’s biological
+          father who sought to reclaim the Casket of Ancient Winters from
+          Asgard. He is killed by Loki inside Odin’s vault in Thor after Loki
+          betrays him to save Odin.
+        </p>
+        <p><span class="title"> Movies: </span>Thor.</p>
+        <p>
+          <span class="title"> TV Series: </span>
+          What If...? (alternate versions).
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Loki Laufeyson, Odin, and Thor Odinson.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Laufey"
+          >curious for more?</a
+        >
+      </dialog>
+      <dialog id="korgDialog" class="popUp">
+        <button id="korgDialogclose" onclick="korgClose()">x</button>
+        <h3>Korg</h3>
+        <p>
+          <span class="title"> About: </span>A Kronan warrior made entirely of
+          rocks who becomes one of Thor's closest friends and allies. After
+          escaping Sakaar, he joins Thor in the fight against Hela and later
+          helps the surviving Asgardians. He is known for his friendly
+          personality, humorous comments, and strong sense of loyalty.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>
+          Thor: Ragnarok, Avengers: Endgame, and Thor: Love and Thunder.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Thor, Miek, Valkyrie, and Bruce Banner.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Korg">
+          curious for more?
+        </a>
+      </dialog>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

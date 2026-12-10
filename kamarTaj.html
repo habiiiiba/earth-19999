@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kamar Taj</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="kamarTaj">
+    <h1>WELCOME TO KAMAR TAJ</h1>
+
+    <div class="slider-wrapper">
+      <button class="arrow" onclick="prevCharacterSlide()">&#10094;</button>
+
+      <div class="characters">
+        <div class="character">
+          <img
+            src="media/shangchi.jpeg"
+            alt="Shang Chi"
+            onclick="shangChiOpen()"
+          />
+          <h3>SHANG CHI</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/katy.jpeg" alt="Katy" onclick="katyOpen()" />
+          <h3>KATY</h3>
+        </div>
+
+        <div class="character">
+          <img
+            src="media/xuXialing.jpeg"
+            alt="Xu Xialing"
+            onclick="xialingOpen()"
+          />
+          <h3>XU XIALING</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/mordo.jpeg" alt="Mordo" onclick="mordoOpen()" />
+          <h3>MORODO</h3>
+        </div>
+
+        <div class="character">
+          <img
+            src="media/kaecilius.jpeg"
+            alt="Kaecilius"
+            onclick="kaeciliusOpen()"
+          />
+          <h3>KAECILIUS</h3>
+        </div>
+      </div>
+      <button class="arrow" onclick="nextCharacterSlide()">&#10095;</button>
+    </div>
+
+    <div class="kamartajPop">
+      <dialog id="shangChiDialog" class="popUp">
+        <button id="shangChiDialogclose" onclick="shangChiClose()">x</button>
+        <h3>Shang-Chi</h3>
+        <h4><span class="title">Superhero Name: </span> Shang-Chi</h4>
+        <p>
+          <span class="title"> About: </span>
+          A skilled martial artist who was trained from a young age by his
+          father, Xu Wenwu, to become an assassin. He escapes his past to live a
+          normal life in San Francisco before being forced to confront his
+          family legacy and wield the mystical Ten Rings.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Shang-Chi and the Legend of the
+          Ten Rings.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Katy, Xu Xialing, Xu Wenwu, and Wong.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Shang-Chi"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="katyDialog" class="popUp">
+        <button id="katyDialogclose" onclick="katyClose()">x</button>
+        <h3>Katy</h3>
+        <p>
+          <span class="title"> About: </span>Shang-Chi’s loyal best friend and
+          coworker in San Francisco who unexpectedly gets drawn into the secret
+          world of the Ten Rings. She discovers a natural talent for archery and
+          helps defend the mystical village of Ta Lo.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>
+          Shang-Chi and the Legend of the Ten Rings.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Shang-Chi, Xu Xialing, and Wong.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Katy_Chen"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="xialingDialog" class="popUp">
+        <button id="xialingDialogclose" onclick="xialingClose()">x</button>
+        <h3>Xu Xialing</h3>
+        <p>
+          <span class="title"> About: </span> Shang-Chi’s estranged younger
+          sister and an accomplished martial artist. After running away from her
+          father’s compound, she builds her own underground fight club in Macau
+          and eventually takes over leadership of the Ten Rings organization
+          after her father's death.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Shang-Chi and the Legend of the
+          Ten Rings.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Shang-Chi, Xu Wenwu, and Katy.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Xu_Xialing"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="mordoDialog" class="popUp">
+        <button id="mordoDialogclose" onclick="mordoClose()">x</button>
+        <h3>Karl Mordo</h3>
+        <p>
+          <span class="title"> About: </span> A former Master of the Mystic Arts
+          and Stephen Strange’s mentor who becomes disillusioned with the
+          Ancient One after discovering she drew power from the Dark Dimension.
+          Believing there are too many sorcerers, he leaves Kamar-Taj to strip
+          other magic users of their powers.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Doctor Strange and Doctor Strange
+          in the Multiverse of Madness (alternate universe version).
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Stephen Strange, The Ancient One, Wong, and Kaecilius.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Karl_Mordo"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="kaeciliusDialog" class="popUp">
+        <button id="kaeciliusDialogclose" onclick="kaeciliusClose()">x</button>
+        <h3>Kaecilius</h3>
+        <p>
+          <span class="title"> About: </span> A former Master of the Mystic Arts
+          and student of the Ancient One who turns against her after losing his
+          family. Seeking immortality and an end to time, he forms a group of
+          Zealots and draws power from the Dark Dimension to summon Dormammu,
+          before ultimately being pulled into the Dark Dimension himself to
+          suffer eternal torment.
+        </p>
+        <p><span class="title"> Movies: </span>Doctor Strange.</p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          The Ancient One, Stephen Strange, Karl Mordo, and Dormammu.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Kaecilius"
+          >curious for more?</a
+        >
+      </dialog>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

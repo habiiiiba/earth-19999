@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Vormir</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body class="vormir">
+    <h1>WELCOME TO VORMIR</h1>
+
+    <div class="slider-wrapper">
+      <button class="arrow" onclick="prevCharacterSlide()">&#10094;</button>
+
+      <div class="characters">
+        <div class="character">
+          <img
+            src="media/redskull.jpeg"
+            alt="Red Skull"
+            onclick="redSkullOpen()"
+          />
+          <h3>RED SKULL</h3>
+        </div>
+
+        <div class="character">
+          <img
+            src="media/soulstone.jpeg"
+            alt="Soul Stone"
+            onclick="soulStoneOpen()"
+          />
+          <h3>SOUL STONE</h3>
+        </div>
+
+        <div class="character">
+          <img
+            src="media/gamorapfp.jpeg"
+            alt="Gamora"
+            onclick="gamoraVormirOpen()"
+          />
+          <h3>GAMORA</h3>
+        </div>
+
+        <div class="character">
+          <img
+            src="media/natasharip.jpeg"
+            alt="Natasha"
+            onclick="natashaVormirOpen()"
+          />
+          <h3>NATASHA</h3>
+        </div>
+      </div>
+      <button class="arrow" onclick="nextCharacterSlide()">&#10095;</button>
+    </div>
+
+    <div class="vormirPop">
+      <dialog id="redSkullDialog" class="popUp">
+        <button id="redSkullDialogclose" onclick="redSkullClose()">x</button>
+        <h3>Red Skull</h3>
+        <h4>
+          <span class="title">Villain Name: </span> Red Skull (later
+          Stonekeeper)
+        </h4>
+        <p>
+          <span class="title"> About: </span>
+          Born Johann Schmidt, he was the former head of HYDRA who sought the
+          power of the Tesseract during World War II before being banished to
+          the desolate planet Vormir. Cursed to serve as the spectral
+          Stonekeeper, he guides seekers to the cliff where the Soul Stone can
+          only be claimed by sacrificing what they love most.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Captain America: The First
+          Avenger, Avengers: Infinity War, and Avengers: Endgame.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          What If...? (alternate versions).
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Steve Rogers, Thanos, Gamora, and Natasha Romanoff.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Red_Skull"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="soulStoneDialog" class="popUp">
+        <button id="soulStoneDialogclose" onclick="soulStoneClose()">x</button>
+        <h3>Soul Stone</h3>
+        <p>
+          <span class="title"> About: </span>
+          One of the six Infinity Stones, hidden on the barren planet Vormir and
+          guarded by Red Skull. Unlike the other stones, it demands an
+          irreversible sacrifice—a soul for a soul—requiring whoever seeks it to
+          lose what they truly love before the stone appears in their grasp.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Avengers: Infinity War and
+          Avengers: Endgame.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          What If...? (alternate versions).
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Red Skull, Thanos, Gamora, Natasha Romanoff, and Clint Barton.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Soul_Stone"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="gamoraVormirDialog" class="popUp">
+        <button id="gamoraVormirDialogclose" onclick="gamoraVormirClose()">
+          x
+        </button>
+        <h3>Gamora</h3>
+        <p>
+          <span class="title"> About: </span>
+          A fierce warrior and the adopted daughter of Thanos who turned against
+          him to join the Guardians of the Galaxy. In Avengers: Infinity War,
+          Thanos forces her to guide him to Vormir to claim the Soul Stone;
+          despite her resistance and attempt to take her own life to stop him,
+          Thanos weeps and throws her off the cliff to her death, completing the
+          sacrifice required to obtain the stone.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Guardians of the Galaxy, Guardians
+          of the Galaxy Vol. 2, Avengers: Infinity War, and Avengers: Endgame
+          (2014 variant).
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          What If...? (alternate versions).
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Thanos, Nebula, Peter Quill, and Red Skull.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Gamora"
+          >curious for more?</a
+        >
+      </dialog>
+
+      <dialog id="natashaVormirDialog" class="popUp">
+        <button id="natashaVormirDialogclose" onclick="natashaVormirClose()">
+          x
+        </button>
+        <h3>Natasha Romanoff</h3>
+        <h4><span class="title">Superhero Name: </span> Black Widow</h4>
+        <p>
+          <span class="title"> About: </span>
+          A former Russian spy and founding Avenger who travels to Vormir with
+          Clint Barton during the Time Heist in Avengers: Endgame to retrieve
+          the Soul Stone. Determined to give Clint a chance to reunite with his
+          family, she fights him to prevent him from sacrificing himself and
+          willingly lets go of his hand at the cliff's edge, falling to her
+          death so the Avengers can undo Thanos’ snap.
+        </p>
+        <p>
+          <span class="title"> Movies: </span>Iron Man 2, The Avengers, Captain
+          America: The Winter Soldier, Avengers: Age of Ultron, Captain America:
+          Civil War, Black Widow, Avengers: Infinity War, and Avengers: Endgame.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          What If...? (alternate versions).
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Clint Barton, Yelena Belova, Steve Rogers, and Red Skull.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Black_Widow"
+          >curious for more?</a
+        >
+      </dialog>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

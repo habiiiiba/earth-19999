@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Egypt</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="egypt">
+    <h1>WELCOME TO EGYPT</h1>
+
+    <div class="slider-wrapper">
+      <button class="arrow" onclick="prevCharacterSlide()">&#10094;</button>
+
+      <div class="characters">
+        <div class="character">
+          <img
+            src="media/moonKnight.jpeg"
+            alt="Moon Knight"
+            onclick="marcSpectorOpen()"
+          />
+          <h3>MARC SPECTOR "MOON KNIGHT"</h3>
+        </div>
+
+        <div class="character">
+          <img src="media/khonshu.jpeg" alt="Khonshu" onclick="khonshuOpen()" />
+          <h3>KHONSHU</h3>
+        </div>
+
+        <div class="character">
+          <img
+            src="media/scarletScarab.jpeg"
+            alt="Scarlet Scarab"
+            onclick="laylaOpen()"
+          />
+          <h3>LAYLA ABDALLAH EL-FAOULY "SCARLET SCARAB"</h3>
+        </div>
+      </div>
+
+      <button class="arrow" onclick="nextCharacterSlide()">&#10095;</button>
+    </div>
+
+    <div class="egyptPop">
+      <dialog id="marcSpectorDialog" class="popUp">
+        <button id="marcSpectorDialogclose" onclick="marcSpectorClose()">
+          x
+        </button>
+        <h3>Marc Spector</h3>
+        <h4><span class="title">Superhero Name: </span>Moon Knight</h4>
+        <p>
+          <span class="title"> About: </span>A former U.S. Marine and mercenary
+          who becomes the avatar of the Egyptian moon god Khonshu. He suffers
+          from dissociative identity disorder, with Steven Grant and Jake
+          Lockley as his other identities. As Moon Knight, he serves Khonshu by
+          protecting those who travel at night.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          Moon Knight.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Steven Grant, Jake Lockley, Khonshu, Layla El-Faouly, and Arthur
+          Harrow.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Moon_Knight">
+          curious for more?
+        </a>
+      </dialog>
+
+      <dialog id="khonshuDialog" class="popUp">
+        <button id="khonshuDialogclose" onclick="khonshuClose()">x</button>
+        <h3>Khonshu</h3>
+        <p>
+          <span class="title"> About: </span>An ancient Egyptian god of the moon
+          and vengeance who chooses Marc Spector as his avatar. He grants Marc
+          supernatural abilities and the power to become Moon Knight in exchange
+          for carrying out his mission of punishing those who harm the innocent.
+          He is often manipulative and demanding toward his chosen avatars.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          Moon Knight.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Marc Spector, Steven Grant, Layla El-Faouly, Taweret, and Arthur
+          Harrow.
+        </p>
+        <a href="https://marvelcinematicuniverse.fandom.com/wiki/Khonshu">
+          curious for more?
+        </a>
+      </dialog>
+
+      <dialog id="laylaDialog" class="popUp">
+        <button id="laylaDialogclose" onclick="laylaClose()">x</button>
+        <h3>Layla El-Faouly</h3>
+        <h4><span class="title">Superhero Name: </span>Scarlet Scarab</h4>
+        <p>
+          <span class="title"> About: </span>An Egyptian archaeologist and
+          adventurer who is Marc Spector's wife. After discovering the truth
+          about Marc's connection to Khonshu, she becomes the temporary avatar
+          of the Egyptian goddess Taweret and gains supernatural abilities,
+          becoming the Scarlet Scarab.
+        </p>
+        <p>
+          <span class="title"> TV Series: </span>
+          Moon Knight.
+        </p>
+        <p>
+          <span class="title"> Related Characters: </span>
+          Marc Spector, Steven Grant, Khonshu, Taweret, and Arthur Harrow.
+        </p>
+        <a
+          href="https://marvelcinematicuniverse.fandom.com/wiki/Scarlet_Scarab"
+        >
+          curious for more?
+        </a>
+      </dialog>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
